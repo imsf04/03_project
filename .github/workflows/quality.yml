@@ -1,0 +1,37 @@
+name: Quality report
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version: "0.13.9"
+      - name: Install locked environment
+        run: uv sync --locked
+      - name: Prepare Dryer's Python grammar
+        run: uv run --locked python -c 'from dryer.treesitter import parser_for; parser_for("python")'
+      - name: Run quality checks
+        id: quality
+        shell: bash
+        run: uv run --locked python tools/quality.py 2>&1 | tee quality.log
+      - name: Upload quality reports
+        if: ${{ !cancelled() && steps.quality.outcome != 'skipped' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: quality-reports
+          path: |
+            .metrics/
+            target/coverage/python/lcov.info
+            quality.log
+          include-hidden-files: true
+          if-no-files-found: error

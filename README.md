@@ -34,6 +34,25 @@ uv run --locked python -m unittest discover -s tests -v
 
 日常命令统一使用 `--locked`。修改依赖用 `uv add`、`uv add --dev` 或 `uv remove`，同时提交 [pyproject.toml](pyproject.toml) 和锁文件。[uv 锁定与同步](https://docs.astral.sh/uv/concepts/projects/sync/)
 
+## 提交与发版
+
+所有进 `main` 的变更都开 PR，包括文档和管理员自己的改动。必需检查 `Submission CI` 使用锁定依赖，核对课程骨架保护区的原始字节，运行 Ruff 与完整 unittest。若合并前 `main` 已更新，将它合入 PR 分支或用 GitHub 的 **Update branch** 更新，再等待检查通过。
+
+维护者从已合入 `main` 的提交选版。下面的版本号仅作示例，`commit` 可以换成选中的较早提交。首次发版的推送会创建 `release` 分支，以后的推送沿分支历史向前推进。
+
+```bash
+git fetch origin main --tags
+version=v0.1.0
+commit=$(git rev-parse origin/main)
+git merge-base --is-ancestor "$commit" origin/main &&
+  git tag -a "$version" "$commit" -m "$version" &&
+  git push --atomic origin "$commit:refs/heads/release" "refs/tags/$version:refs/tags/$version"
+```
+
+标签使用 `vX.Y.Z`。Actions 核对该提交在 `main` 和 `release` 的历史中，重新运行同一套 CI，并从标签提交中取出 `project_skeleton.py` 发布。交作业时，从 [GitHub Releases](https://github.com/imsf04/03_project/releases) 下载 **project_skeleton.py** 附件。页面附带的 ZIP 和 tar.gz 包含整个仓库。
+
+完整质量报告可在 Actions 页选择 **Quality report → Run workflow** 生成。运行结束后可下载原始报告，包括严格变异检查失败时的记录。
+
 ## Python 代码约定
 
 - 开发代码使用 Python 3.12 语法，源文件为 UTF-8，四空格缩进，Ruff 格式化目标行宽 88。函数、变量和模块用英文 `snake_case`，类用 `PascalCase`，常量用 `UPPER_CASE`。坐标统一用 `(row, col)`。[PEP 8](https://peps.python.org/pep-0008/)

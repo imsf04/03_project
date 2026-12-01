@@ -1,0 +1,99 @@
+name: Release submission
+
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  eligibility:
+    name: Check release branches
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-24.04
+    outputs:
+      commit: ${{ steps.candidate.outputs.commit }}
+      blob: ${{ steps.candidate.outputs.blob }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - id: candidate
+        name: Verify the pushed version is in main and release
+        shell: bash
+        run: |
+          commit=$(git rev-parse HEAD)
+          test "$(git rev-parse "$GITHUB_REF^{commit}")" = "$commit"
+          for branch in main release; do
+            if ! git merge-base --is-ancestor "$commit" "origin/$branch"; then
+              echo "::error::$commit is not reachable from origin/$branch"
+              exit 1
+            fi
+          done
+          blob=$(git rev-parse "$commit:project_skeleton.py")
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          echo "blob=$blob" >> "$GITHUB_OUTPUT"
+
+  ci:
+    needs: eligibility
+    uses: ./.github/workflows/ci.yml
+
+  publish:
+    name: Publish submission
+    needs: [eligibility, ci]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Publish the verified Git blob as a release asset
+        shell: bash
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ needs.eligibility.outputs.commit }}
+          BLOB: ${{ needs.eligibility.outputs.blob }}
+        run: |
+          tag=$GITHUB_REF_NAME
+          name=project_skeleton.py
+          asset="$RUNNER_TEMP/$name"
+          remote_commit=$(gh api "repos/$GH_REPO/commits/tags/$tag" --jq .sha)
+          test "$remote_commit" = "$COMMIT"
+          gh api "repos/$GH_REPO/git/blobs/$BLOB" -H 'Accept: application/vnd.github.raw+json' > "$asset"
+          test "$(git hash-object --no-filters "$asset")" = "$BLOB"
+
+          release=$(gh api --paginate "repos/$GH_REPO/releases?per_page=100" |
+            jq -c --arg tag "$tag" '.[] | select(.tag_name == $tag)')
+          notes="Submission commit: $COMMIT"
+          if [[ -z "$release" ]]; then
+            gh release create "$tag" --verify-tag --target "$COMMIT" --draft --title "$tag" --notes "$notes"
+            draft=true
+          else
+            jq -e --arg name "$name" 'all(.assets[]; .name == $name)' <<< "$release" > /dev/null
+            draft=$(jq -r .draft <<< "$release")
+            previous_notes=$(jq -r '.body // ""' <<< "$release")
+            if [[ "$previous_notes" == *"$COMMIT"* ]]; then
+              notes=$previous_notes
+            elif [[ "$draft" == true ]]; then
+              notes="${previous_notes:+$previous_notes$'\n\n'}$notes"
+            else
+              echo "::error::Published release notes do not match $COMMIT"
+              exit 1
+            fi
+          fi
+
+          if [[ "$draft" == true ]]; then
+            gh release upload "$tag" "$asset" --clobber
+          fi
+          gh release download "$tag" --pattern "$name" --output "$RUNNER_TEMP/downloaded.py"
+          cmp "$asset" "$RUNNER_TEMP/downloaded.py"
+          if [[ "$draft" == true ]]; then
+            gh release edit "$tag" --draft=false --notes "$notes"
+          fi
