@@ -4,7 +4,7 @@ import time
 
 #%% Constants that may be modified during tests ###############################
 
-COLOR_EDGE  = [209, 139,  71] # dark  brown
+COLOR_EDGE  = [209, 139,  71] # dark brown
 COLOR_BOARD = [255, 206, 158] # light brown
 COLOR_STONE  = {+1: [  0,   0,   0], # black
                 -1: [255, 255, 255]} # white
