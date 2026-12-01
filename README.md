@@ -38,13 +38,15 @@ uv run --locked python -m unittest discover -s tests -v
 
 所有进 `main` 的变更都开 PR，包括文档和管理员自己的改动。必需检查 `Submission CI` 使用锁定依赖，核对课程骨架保护区的原始字节，运行 Ruff 与完整 unittest。若合并前 `main` 已更新，将它合入 PR 分支或用 GitHub 的 **Update branch** 更新，再等待检查通过。
 
-维护者从已合入 `main` 的提交选版。下面的版本号仅作示例，`commit` 可以换成选中的较早提交。首次发版的推送会创建 `release` 分支，以后的推送沿分支历史向前推进。
+维护者从已合入 `main` 且包含发布工作流的提交中选版。GitHub 从标签指向的提交读取工作流。下面的版本号仅作示例，`commit` 也可指定符合条件的较早提交。首次发版的推送会创建 `release` 分支，以后的推送沿分支历史向前推进。
 
 ```bash
 git fetch origin main --tags
 version=v0.1.0
 commit=$(git rev-parse origin/main)
 git merge-base --is-ancestor "$commit" origin/main &&
+  git cat-file -e "$commit:.github/workflows/release.yml" &&
+  [[ $version =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] &&
   git tag -a "$version" "$commit" -m "$version" &&
   git push --atomic origin "$commit:refs/heads/release" "refs/tags/$version:refs/tags/$version"
 ```
