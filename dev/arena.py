@@ -178,7 +178,7 @@ def main() -> None:
             staged.write_text(json.dumps(match, separators=(",", ":")) + "\n")
             args.path.hardlink_to(staged)
     else:
-        data = json.loads(args.path.read_text())
+        data = json.loads(args.path.read_bytes())
         if "games" in data:
             for match in data["games"]:
                 replay(match)
