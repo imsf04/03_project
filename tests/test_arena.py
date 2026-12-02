@@ -26,16 +26,17 @@ class ArenaTests(unittest.TestCase):
     def setUp(self) -> None:
         self.addCleanup(np.random.set_state, np.random.get_state())
         self.folder = Path(self.enterContext(TemporaryDirectory()))
-        self.black = self.folder / "black.py"
-        self.white = self.folder / "white.py"
-        self.black.write_text(SCRIPTED_PLAYER)
-        self.white.write_text(SCRIPTED_PLAYER + "\n")
+        self.uct = self.folder / "uct.py"
+        self.uct.write_text(SCRIPTED_PLAYER)
         self.enterContext(patch.object(arena.game, "NUM_OF_ROWS", 3))
         self.enterContext(patch.object(arena.game, "NUM_OF_COLS", 2))
 
-    def draw(self) -> dict:
-        with patch.object(arena, "perf_counter", side_effect=range(12)):
-            return arena.record(self.black, self.white, 5002, 0.125)
+    def draw(self, budget: float = 0.125) -> dict:
+        with (
+            patch.object(arena, "UCT", self.uct.resolve()),
+            patch.object(arena, "perf_counter", side_effect=range(12)),
+        ):
+            return arena.record(self.uct, self.uct, 5002, budget)
 
     def test_record_keeps_board_players_root_rewards_and_whole_turn_duration(
         self,
@@ -56,16 +57,18 @@ class ArenaTests(unittest.TestCase):
             match["black"],
             {
                 "strategy": "pure UCT",
-                "source": "black.py",
-                "sha256": sha256(self.black.read_bytes()).hexdigest(),
+                "source": "uct.py",
+                "sha256": sha256(self.uct.read_bytes()).hexdigest(),
+                "seconds_per_move": 0.125,
             },
         )
         self.assertEqual(
             match["white"],
             {
                 "strategy": "UCT + root tactics",
-                "source": "white.py",
-                "sha256": sha256(self.white.read_bytes()).hexdigest(),
+                "source": "uct.py",
+                "sha256": sha256(self.uct.read_bytes()).hexdigest(),
+                "seconds_per_move": 0.125,
             },
         )
         self.assertEqual(len(match["moves"]), 6)
@@ -172,12 +175,51 @@ class ArenaTests(unittest.TestCase):
             json.loads(output.getvalue()), json.loads(path.read_text())["result"]
         )
 
-    def test_each_move_requires_a_search_observation(self) -> None:
-        self.white.write_text(
-            "def best_move(state, color):\n    return next(zip(*(state[0] == 0).nonzero()))\n"
-        )
+    def test_replaying_a_bundle_checks_every_game(self) -> None:
+        path = self.folder / "bundle.json"
+        games = [self.draw(), self.draw()]
+        self.enterContext(patch.object(sys, "argv", ["arena", "replay", str(path)]))
+        path.write_text(json.dumps({"games": games}))
+        with redirect_stdout(io.StringIO()) as output:
+            arena.main()
+        self.assertEqual(json.loads(output.getvalue()), {"replayed": 2})
+        games[1]["moves"].pop()
+        path.write_text(json.dumps({"games": games}))
         with self.assertRaises(ValueError):
-            self.draw()
+            arena.main()
+
+    def test_v6_can_play_and_replay_without_search_observations(self) -> None:
+        path = self.folder / "v6.json"
+        args = ["arena", "play", str(path)]
+        with patch.object(sys, "argv", args), redirect_stdout(io.StringIO()):
+            arena.main()
+        record = json.loads(path.read_text())
+        self.assertEqual(record["black"]["source"], "gomoku.py")
+        self.assertEqual(record["white"], record["black"])
+        self.assertNotIn("seconds_per_move", record)
+        self.assertEqual(len(record["moves"]), 6)
+        self.assertTrue(all("simulations" not in move for move in record["moves"]))
+        self.assertEqual(arena.replay(record)["competition_winner"], -1)
+
+    def test_only_uct_moves_in_a_mixed_game_carry_search_statistics(self) -> None:
+        v6 = Path(arena.game.__file__)
+        for black, white in ((arena.UCT, v6), (v6, arena.UCT)):
+            with self.subTest(black=black.name):
+                match = arena.record(black, white, 5002, 0.005)
+                self.assertNotIn("seconds_per_move", match)
+                for color, name in ((1, "black"), (-1, "white")):
+                    observed = match[name]["source"] == "uct.py"
+                    self.assertEqual("seconds_per_move" in match[name], observed)
+                    if observed:
+                        self.assertEqual(match[name]["strategy"], "UCT + root tactics")
+                    moves = [m for m in match["moves"] if m["color"] == color]
+                    for move in moves:
+                        self.assertEqual("children" in move, observed)
+                        if observed:
+                            self.assertIn(
+                                move["point"], [c[:2] for c in move["children"]]
+                            )
+                self.assertEqual(arena.replay(match), match["result"])
 
     def test_cli_requires_an_action(self) -> None:
         with (
@@ -194,10 +236,10 @@ class ArenaTests(unittest.TestCase):
                 patch.object(arena, "initial_state") as setup,
             ):
                 with self.assertRaises(ValueError):
-                    arena.record(self.black, self.white, 5002, budget)
+                    arena.record(self.uct, self.uct, 5002, budget)
                 setup.assert_not_called()
         for budget in (0.1, 5.0):
-            record = arena.record(self.black, self.white, 5002, budget)
+            record = self.draw(budget)
             self.assertEqual(record["seconds_per_move"], budget)
 
     def test_play_publishes_only_a_complete_verified_match(self) -> None:

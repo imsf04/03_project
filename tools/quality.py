@@ -15,8 +15,9 @@ from tempfile import TemporaryDirectory
 
 from mutator.edn import loads
 
-SOURCE = Path("project_skeleton.py")
+SOURCE = Path("gomoku.py")
 SOURCES = (SOURCE, Path("dev/arena.py"), Path("tools/quality.py"))
+SNAPSHOT = (*SOURCES, Path("tools/check_skeleton.py"), Path("archive/players/uct.py"))
 METRICS = Path(".metrics")
 
 
@@ -118,8 +119,8 @@ def main() -> int:
     # Mutator restores the initial source at exit. Give it an isolated copy so
     # it cannot revert edits made in the working tree during a run.
     with TemporaryDirectory(prefix="gomoku-quality-") as directory, chdir(directory):
-        for path in SOURCES:
-            path.parent.mkdir(exist_ok=True)
+        for path in SNAPSHOT:
+            path.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(root / path, path)
         shutil.copytree(
             root / "tests", "tests", ignore=shutil.ignore_patterns("__pycache__")

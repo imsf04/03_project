@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 import numpy as np
 
-import project_skeleton as game
+from archive.players import uct as game
 
 type Point = tuple[int, int]
 type State = tuple[np.ndarray, np.ndarray, np.ndarray]

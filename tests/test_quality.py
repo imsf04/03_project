@@ -15,8 +15,8 @@ class QualityGateTests(unittest.TestCase):
         self.root = Path(self.enterContext(TemporaryDirectory()))
         self.enterContext(chdir(self.root))
         self.enterContext(redirect_stdout(io.StringIO()))
-        for path in quality.SOURCES:
-            path.parent.mkdir(exist_ok=True)
+        for path in quality.SNAPSHOT:
+            path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text("fixture")
         marker = "#" * 75
         quality.SOURCE.write_text(
@@ -86,25 +86,23 @@ class QualityGateTests(unittest.TestCase):
             self.assertIn(
                 f"{path}: CRAP max={score}, mutations={{'KILLED': 1}}", summary
             )
-        course_report = summary.index(
-            "project_skeleton.py: CRAP max=1, mutations={'KILLED': 1}"
-        )
+        course_report = summary.index("gomoku.py: CRAP max=1, mutations={'KILLED': 1}")
         self.assertEqual(summary[course_report + 1], "Editable regions: {'KILLED': 1}")
 
     def test_nested_methods_count_toward_their_source_file(self) -> None:
-        Path(".metrics/mutate/project_skeleton.Node.edn").write_text(
-            '{:source "project_skeleton.py" :namespace "project_skeleton.Node" :forms [{:sites 1}]}'
+        Path(".metrics/mutate/gomoku.Node.edn").write_text(
+            '{:source "gomoku.py" :namespace "gomoku.Node" :forms [{:sites 1}]}'
         )
         self.assertEqual(
             quality.namespace_sites(quality.SOURCE),
-            {"project_skeleton": 1, "project_skeleton.Node": 1},
+            {"gomoku": 1, "gomoku.Node": 1},
         )
         with Path(".metrics/mutation.log").open("a") as log:
-            log.write("KILLED project_skeleton.py:6 change\n")
+            log.write("KILLED gomoku.py:6 change\n")
         crap = Path(".metrics/crap.edn")
         crap.write_text(
             crap.read_text().replace(
-                ":entries [", ':entries [{:namespace "project_skeleton.Node" :crap 10} '
+                ":entries [", ':entries [{:namespace "gomoku.Node" :crap 10} '
             )
         )
         self.assertEqual(quality.check_reports(), 1)
@@ -167,7 +165,7 @@ class QualityGateTests(unittest.TestCase):
         def run_fixture(workers: int) -> None:
             self.assertEqual(workers, 4)
             self.assertNotEqual(Path.cwd(), self.root)
-            for path in quality.SOURCES:
+            for path in quality.SNAPSHOT:
                 self.assertEqual(path.read_bytes(), (self.root / path).read_bytes())
             self.assertEqual(Path("tests/example.py").read_text(), "test fixture")
             Path(".metrics/mutate").mkdir(parents=True)

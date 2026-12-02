@@ -5,7 +5,7 @@ from unittest.mock import patch
 import numpy as np
 import pygame as pg
 
-import project_skeleton as game
+import gomoku as game
 
 
 class RenderingTests(unittest.TestCase):

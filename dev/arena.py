@@ -10,7 +10,9 @@ from time import perf_counter
 
 import numpy as np
 
-import project_skeleton as game
+import gomoku as game
+
+UCT = Path(game.__file__).resolve().parent / "archive" / "players" / "uct.py"
 
 type State = tuple[np.ndarray, np.ndarray, np.ndarray]
 type Point = tuple[int, int]
@@ -27,14 +29,18 @@ def initial_state() -> State:
     )
 
 
-def observed_player(
-    path: Path, budget: float, tactics: bool, decisions: list
-) -> Player:
+def load_player(
+    path: Path, budget: float, observations: list, *, tactics: bool = True
+) -> tuple[Player, dict]:
     search = runpy.run_path(str(path))["best_move"]
-    search.budget = budget
-    search.tactics = tactics
-    search.observe = decisions.append
-    return search
+    info = {"source": path.name, "sha256": sha256(path.read_bytes()).hexdigest()}
+    if path.resolve() == UCT:
+        search.budget = budget
+        search.tactics = tactics
+        search.observe = observations.append
+        info["strategy"] = "UCT + root tactics" if tactics else "pure UCT"
+        info["seconds_per_move"] = budget
+    return search, info
 
 
 def place(state: State, color: int, point: Point) -> None:
@@ -58,7 +64,11 @@ def outcome(state: State, judge: Judge, color: int) -> dict | None:
 
 
 def play_game(
-    state: State, black: Player, white: Player, judge: Judge
+    state: State,
+    black: Player,
+    white: Player,
+    judge: Judge,
+    observations: list | None = None,
 ) -> tuple[list, dict]:
     moves = []
     for color, player in cycle(((1, black), (-1, white))):
@@ -66,9 +76,10 @@ def play_game(
         point = player(state, color)
         elapsed = perf_counter() - start
         place(state, color, point)
-        moves.append(
-            {"color": color, "point": list(map(int, point)), "seconds": elapsed}
-        )
+        move = {"color": color, "point": list(map(int, point)), "seconds": elapsed}
+        if observations:
+            move.update(search_stats(observations.pop()))
+        moves.append(move)
         result = outcome(state, judge, color)
         if result is not None:
             return moves, result
@@ -87,38 +98,36 @@ def search_stats(observation: tuple) -> dict:
     }
 
 
-def record(black: Path, white: Path, seed: int, budget: float) -> dict:
+def record(black: Path, white: Path, seed: int, budget: float = 0.20) -> dict:
     if not 0 < budget <= 5:
         raise ValueError(
             "Move budget must be greater than zero and at most five seconds"
         )
     np.random.seed(seed)
     state = initial_state()
-    decisions = []
-    black_player = observed_player(black, budget, False, decisions)
-    white_player = observed_player(white, budget, True, decisions)
-    moves, result = play_game(state, black_player, white_player, game.check_result)
-    for move, observation in zip(moves, decisions, strict=True):
-        move.update(search_stats(observation))
-    return {
+    observations = []
+    # Two copies of the archived UCT reproduce the original strategy comparison.
+    uct_duel = black.resolve() == white.resolve() == UCT
+    black_player, black_info = load_player(
+        black, budget, observations, tactics=not uct_duel
+    )
+    white_player, white_info = load_player(white, budget, observations)
+    moves, result = play_game(
+        state, black_player, white_player, game.check_result, observations
+    )
+    match = {
         "seed": seed,
         "size": list(state[0].shape),
         "horizontal_edges": state[1].tolist(),
         "vertical_edges": state[2].tolist(),
-        "seconds_per_move": budget,
-        "black": {
-            "source": black.name,
-            "sha256": sha256(black.read_bytes()).hexdigest(),
-            "strategy": "pure UCT",
-        },
-        "white": {
-            "source": white.name,
-            "sha256": sha256(white.read_bytes()).hexdigest(),
-            "strategy": "UCT + root tactics",
-        },
+        "black": black_info,
+        "white": white_info,
         "moves": moves,
         "result": result,
     }
+    if uct_duel:
+        match["seconds_per_move"] = budget
+    return match
 
 
 def replay(game_record: dict) -> dict:
@@ -148,7 +157,12 @@ def main() -> None:
     play = commands.add_parser("play")
     play.add_argument("path", type=Path)
     play.add_argument("--seed", type=int, default=5002)
-    play.add_argument("--budget", type=float, default=0.20)
+    play.add_argument(
+        "--budget",
+        type=float,
+        default=0.20,
+        help="Seconds per move for archive/players/uct.py only (default 0.20)",
+    )
     for color in ("black", "white"):
         play.add_argument(f"--{color}", type=Path, default=Path(game.__file__))
     commands.add_parser("replay").add_argument("path", type=Path)
@@ -164,7 +178,13 @@ def main() -> None:
             staged.write_text(json.dumps(match, separators=(",", ":")) + "\n")
             args.path.hardlink_to(staged)
     else:
-        result = replay(json.loads(args.path.read_text()))
+        data = json.loads(args.path.read_text())
+        if "games" in data:
+            for match in data["games"]:
+                replay(match)
+            result = {"replayed": len(data["games"])}
+        else:
+            result = replay(data)
     print(json.dumps(result))
 
 

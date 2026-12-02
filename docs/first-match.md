@@ -20,7 +20,7 @@
 | 观察到的问题 | 改动与验证 |
 |---|---|
 | 原骨架把官方图 6 的白方横五判作未终局。 | 先用原题矩阵和有、无断边的成对局面复现，再按极大同色连通段裁决。覆盖最后一手成五、满盘无胜和双向斜线。[裁判测试](../tests/test_rules.py) |
-| 在一次 159 手模拟中，每手全盘判局耗时合计约 0.139 秒。 | 搜索使用带行间隔的整数位图。用独立的课程裁判重放小棋盘上的搜索，核对输赢、回传和访问数。受控 32 次迭代中，必胜和必败两臂分别获得 28 和 4 次访问。补测四列棋盘，检出跨行假斜线。NumPy 的小端位序和末尾补零语义支持移除多余的零行。[搜索测试](../tests/test_search.py) · [NumPy packbits 文档](https://numpy.org/doc/stable/reference/generated/numpy.packbits.html) |
+| 在一次 159 手模拟中，每手全盘判局耗时合计约 0.139 秒。 | 搜索使用带行间隔的整数位图。用独立的课程裁判重放小棋盘上的搜索，核对输赢、回传和访问数。受控 32 次迭代中，必胜和必败两臂分别获得 28 和 4 次访问。补测四列棋盘，检出跨行假斜线。NumPy 的小端位序和末尾补零语义支持移除多余的零行。[搜索测试](../archive/tests/test_search.py) · [NumPy packbits 文档](https://numpy.org/doc/stable/reference/generated/numpy.packbits.html) |
 | 骨架没有写入真实棋盘。修复后，审查又复现了电脑思考期间的点击被用作人类下一手。 | 两种执色使用真实 Pygame 事件和 Surface 验证。换手时清除积压点击，保留关闭请求。终局后的点击不能落子，也不能关闭窗口。另在 SDL 虚拟屏上以真实默认 UCT 配合脚本点击跑到终局，人执黑 77 手、人执白 67 手，均核对了锁盘和关闭。[GUI 测试](../tests/test_gui.py) · [绘图测试](../tests/test_rendering.py) |
 | 单文件提交由课程主程序导入，开发目录可能不在场。 | 将提交件单独复制、改名，在新解释器中以两种执色读取只读局面并返回空点。核对原件，三处可写区之外逐字节一致，全文件保留 CRLF。[提交检查](../tests/test_submission.py) |
 | 对局器收到无穷预算会一直搜索，开局时报错曾留下占位文件。 | 在配置入口检查课程允许的预算，整局重放通过后再发布完整棋谱。已有记录受保留，失败后可重试。[对局器测试](../tests/test_arena.py) |
@@ -28,7 +28,7 @@
 
 ## 质量检查
 
-在仓库根目录运行 `uv run --locked python tools/quality.py`。44 项 unittest 通过，Ruff 的 lint、格式和 uv 锁文件检查通过。Crapper、Dryer、Mutator 的测量对象是全部三个运行或工具源文件，测试文件用于驱动测量。Dryer 以 0.8 为阈值检查三个文件，发现 0 对重复候选。
+以下结果来自首版 UCT，原文件名为 `project_skeleton.py`，现存于 [历史棋手目录](../archive/players/uct.py)。当时在仓库根目录运行 `uv run --locked python tools/quality.py`。44 项 unittest 通过，Ruff 的 lint、格式和 uv 锁文件检查通过。Crapper、Dryer、Mutator 的测量对象是全部三个运行或工具源文件，测试文件用于驱动测量。Dryer 以 0.8 为阈值检查三个文件，发现 0 对重复候选。
 
 | 文件或范围 | 最大 CRAP | 杀死 / 生成 | 未覆盖 | 存活 |
 |---|---:|---:|---:|---:|

@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from project_skeleton import check_result
+from gomoku import check_result
 
 type State = tuple[np.ndarray, np.ndarray, np.ndarray]
 type Points = set[tuple[int, int]]

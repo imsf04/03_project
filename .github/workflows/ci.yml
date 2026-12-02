@@ -5,6 +5,13 @@ on:
     branches: [main]
     types: [opened, synchronize, reopened, edited]
   workflow_call:
+    outputs:
+      filename:
+        description: Course submission checked by CI
+        value: ${{ jobs.submission.outputs.filename }}
+      blob:
+        description: Git blob of the checked file
+        value: ${{ jobs.submission.outputs.blob }}
 
 permissions:
   contents: read
@@ -13,6 +20,9 @@ jobs:
   submission:
     name: Submission CI
     runs-on: ubuntu-24.04
+    outputs:
+      filename: ${{ steps.skeleton.outputs.filename }}
+      blob: ${{ steps.skeleton.outputs.blob }}
     env:
       SDL_VIDEODRIVER: dummy
       SDL_AUDIODRIVER: dummy
@@ -27,10 +37,22 @@ jobs:
       - name: Install locked environment
         run: uv sync --locked
       - name: Check course skeleton
-        run: uv run --locked python tools/check_skeleton.py
+        id: skeleton
+        shell: bash
+        run: |
+          filename=$(uv run --locked python tools/check_skeleton.py)
+          blob=$(git rev-parse "HEAD:$filename")
+          echo "filename=$filename" >> "$GITHUB_OUTPUT"
+          echo "blob=$blob" >> "$GITHUB_OUTPUT"
       - name: Lint
         run: uv run --locked ruff check .
       - name: Check formatting
         run: uv run --locked ruff format --check .
       - name: Run tests
         run: uv run --locked python -m unittest discover -s tests -v
+      - name: Test the archived UCT baseline
+        run: uv run --locked python -m unittest discover -s archive/tests -v
+      - name: Replay archived games
+        run: |
+          uv run --locked python -m dev.arena replay games/first-match.json
+          uv run --locked python -m dev.arena replay games/v6/results.json
