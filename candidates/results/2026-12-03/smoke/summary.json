@@ -1,0 +1,87 @@
+{
+  "generated": "2026-12-03T15:02:41",
+  "seeds": [
+    7101,
+    7102
+  ],
+  "candidates": [
+    {
+      "name": "yPeng",
+      "path": "candidates/yPeng.py",
+      "sha256": "2be6b6b52514a34d7da68800f4b3df40980f20d561456a4f69a235f49db7d2b0",
+      "protected": true,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": true
+    },
+    {
+      "name": "zhZhang",
+      "path": "candidates/zhZhang.py",
+      "sha256": "2cc27ccb5b2eb201805e65dfdc673d3a531a2161f963c47f15ece25a2f53bfd2",
+      "protected": false,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": false
+    }
+  ],
+  "matches": [
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 1,
+      "a_seconds": 69.841,
+      "b_seconds": 20.093,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/smoke/games/yPeng-black-vs-zhZhang-white-s7101.json",
+          "seed": 7101,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 17.726,
+            "zhZhang": 3.801
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/smoke/games/zhZhang-black-vs-yPeng-white-s7102.json",
+          "seed": 7102,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 16.292,
+            "yPeng": 52.115
+          }
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "name": "yPeng",
+      "points": 1.0,
+      "match_wins": 1,
+      "match_draws": 0,
+      "game_wins": 2,
+      "game_draws": 1,
+      "seconds": 69.841
+    },
+    {
+      "rank": 2,
+      "name": "zhZhang",
+      "points": 0.0,
+      "match_wins": 0,
+      "match_draws": 0,
+      "game_wins": 0,
+      "game_draws": 0,
+      "seconds": 20.093
+    }
+  ]
+}

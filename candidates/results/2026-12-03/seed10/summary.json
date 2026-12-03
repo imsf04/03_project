@@ -1,0 +1,432 @@
+{
+  "generated": "2026-12-03T15:32:28",
+  "seeds": [
+    7101,
+    7102
+  ],
+  "rounds": 10,
+  "candidates": [
+    {
+      "name": "yPeng",
+      "path": "candidates/yPeng.py",
+      "sha256": "2be6b6b52514a34d7da68800f4b3df40980f20d561456a4f69a235f49db7d2b0",
+      "protected": true,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": true
+    },
+    {
+      "name": "zhZhang",
+      "path": "candidates/zhZhang.py",
+      "sha256": "2cc27ccb5b2eb201805e65dfdc673d3a531a2161f963c47f15ece25a2f53bfd2",
+      "protected": false,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": false
+    }
+  ],
+  "matches": [
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7101,
+      "seed_b": 7102,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 0,
+      "a_seconds": 28.363,
+      "b_seconds": 7.819,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7101.json",
+          "seed": 7101,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 8.29,
+            "zhZhang": 2.797
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7102.json",
+          "seed": 7102,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "zhZhang": 5.022,
+            "yPeng": 20.073
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7103,
+      "seed_b": 7104,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 0,
+      "a_seconds": 17.463,
+      "b_seconds": 5.007,
+      "winner": "zhZhang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7103.json",
+          "seed": 7103,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 10.732,
+            "zhZhang": 2.371
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7104.json",
+          "seed": 7104,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "zhZhang",
+          "draw": false,
+          "seconds": {
+            "zhZhang": 2.636,
+            "yPeng": 6.731
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7105,
+      "seed_b": 7106,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 1,
+      "a_seconds": 54.647,
+      "b_seconds": 21.73,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7105.json",
+          "seed": 7105,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 21.691,
+            "zhZhang": 3.768
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7106.json",
+          "seed": 7106,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 17.962,
+            "yPeng": 32.956
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7107,
+      "seed_b": 7108,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 1,
+      "a_seconds": 47.267,
+      "b_seconds": 20.566,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+          "seed": 7107,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 12.479,
+            "zhZhang": 2.358
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7108.json",
+          "seed": 7108,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 18.208,
+            "yPeng": 34.788
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7109,
+      "seed_b": 7110,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 1,
+      "a_seconds": 64.269,
+      "b_seconds": 21.627,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7109.json",
+          "seed": 7109,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 17.879,
+            "zhZhang": 3.56
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7110.json",
+          "seed": 7110,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 18.067,
+            "yPeng": 46.39
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7111,
+      "seed_b": 7112,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 1,
+      "a_seconds": 45.197,
+      "b_seconds": 18.784,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+          "seed": 7111,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 1.933,
+            "zhZhang": 1.016
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7112.json",
+          "seed": 7112,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 17.768,
+            "yPeng": 43.264
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7113,
+      "seed_b": 7114,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 0,
+      "a_seconds": 26.634,
+      "b_seconds": 6.462,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7113.json",
+          "seed": 7113,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 20.488,
+            "zhZhang": 3.417
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7114.json",
+          "seed": 7114,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "zhZhang": 3.045,
+            "yPeng": 6.146
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7115,
+      "seed_b": 7116,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 78.217,
+      "b_seconds": 35.266,
+      "winner": "zhZhang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7115.json",
+          "seed": 7115,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "zhZhang",
+          "draw": true,
+          "seconds": {
+            "yPeng": 48.695,
+            "zhZhang": 17.288
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7116.json",
+          "seed": 7116,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 17.978,
+            "yPeng": 29.522
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7117,
+      "seed_b": 7118,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 0,
+      "a_seconds": 38.033,
+      "b_seconds": 7.171,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+          "seed": 7117,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 18.974,
+            "zhZhang": 3.499
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7118.json",
+          "seed": 7118,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "zhZhang": 3.672,
+            "yPeng": 19.059
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7119,
+      "seed_b": 7120,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 0,
+      "a_seconds": 25.663,
+      "b_seconds": 6.285,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7119.json",
+          "seed": 7119,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 14.526,
+            "zhZhang": 2.851
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/seed10/games/zhZhang-black-vs-yPeng-white-s7120.json",
+          "seed": 7120,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "zhZhang": 3.434,
+            "yPeng": 11.137
+          }
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "name": "yPeng",
+      "points": 8.0,
+      "match_wins": 8,
+      "match_draws": 0,
+      "game_wins": 18,
+      "game_draws": 5,
+      "seconds": 425.75300000000004
+    },
+    {
+      "rank": 2,
+      "name": "zhZhang",
+      "points": 2.0,
+      "match_wins": 2,
+      "match_draws": 0,
+      "game_wins": 2,
+      "game_draws": 1,
+      "seconds": 150.71699999999998
+    }
+  ]
+}

@@ -33,7 +33,7 @@ default = true
 target-version = "py312"
 line-length = 88
 include = ["*.py"]
-extend-exclude = ["archive/players"]
+extend-exclude = ["archive/players", "candidates"]
 force-exclude = true
 
 [tool.ruff.lint]
@@ -45,4 +45,4 @@ select = ["E4", "E7", "E9", "F", "I", "ANN"]
 
 [tool.ruff.format]
 # The course only allows changes inside the three designated function bodies.
-exclude = ["gomoku.py"]
+exclude = ["gomoku.py", "candidates"]
