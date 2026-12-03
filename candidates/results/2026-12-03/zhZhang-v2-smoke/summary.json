@@ -1,0 +1,90 @@
+{
+  "generated": "2026-12-03T17:06:18",
+  "seeds": [
+    7101,
+    7102
+  ],
+  "rounds": 1,
+  "candidates": [
+    {
+      "name": "yPeng",
+      "path": "candidates/yPeng.py",
+      "sha256": "2be6b6b52514a34d7da68800f4b3df40980f20d561456a4f69a235f49db7d2b0",
+      "protected": true,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": true
+    },
+    {
+      "name": "zhZhang",
+      "path": "candidates/zhZhang.py",
+      "sha256": "5adfd7e039fc3f9d44ac637ab305a2d4006cb3e16ab66c84662280701078f5f2",
+      "protected": false,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": false
+    }
+  ],
+  "matches": [
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 7101,
+      "seed_b": 7102,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 0,
+      "a_seconds": 74.575,
+      "b_seconds": 11.468,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/zhZhang-v2-smoke/games/yPeng-black-vs-zhZhang-white-s7101.json",
+          "seed": 7101,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 40.764,
+            "zhZhang": 5.49
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/zhZhang-v2-smoke/games/zhZhang-black-vs-yPeng-white-s7102.json",
+          "seed": 7102,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "zhZhang": 5.978,
+            "yPeng": 33.811
+          }
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "name": "yPeng",
+      "points": 1.0,
+      "match_wins": 1,
+      "match_draws": 0,
+      "game_wins": 2,
+      "game_draws": 0,
+      "seconds": 74.575
+    },
+    {
+      "rank": 2,
+      "name": "zhZhang",
+      "points": 0.0,
+      "match_wins": 0,
+      "match_draws": 0,
+      "game_wins": 0,
+      "game_draws": 0,
+      "seconds": 11.468
+    }
+  ]
+}

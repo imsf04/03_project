@@ -1,0 +1,417 @@
+{
+  "generated": "2026-12-03T17:22:29",
+  "seeds": [
+    42,
+    5002,
+    2026,
+    31,
+    51,
+    79
+  ],
+  "rounds": 3,
+  "candidates": [
+    {
+      "name": "yPeng",
+      "path": "candidates/yPeng.py",
+      "sha256": "2be6b6b52514a34d7da68800f4b3df40980f20d561456a4f69a235f49db7d2b0",
+      "protected": true,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": true
+    },
+    {
+      "name": "zhZhang",
+      "path": "candidates/zhZhang.py",
+      "sha256": "5adfd7e039fc3f9d44ac637ab305a2d4006cb3e16ab66c84662280701078f5f2",
+      "protected": false,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": false
+    },
+    {
+      "name": "kWang",
+      "path": "candidates/kWang.py",
+      "sha256": "7250c80b38dd8ac9c34d457fff8efb5fc796c2345c8861ea6f52551ba338e1cb",
+      "protected": false,
+      "imports_ok": true,
+      "runnable": true,
+      "adoptable": false
+    }
+  ],
+  "matches": [
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 42,
+      "seed_b": 5002,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 85.588,
+      "b_seconds": 35.68,
+      "winner": "zhZhang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-zhZhang-white-s42.json",
+          "seed": 42,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "zhZhang",
+          "draw": true,
+          "seconds": {
+            "yPeng": 46.635,
+            "zhZhang": 17.927
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/zhZhang-black-vs-yPeng-white-s5002.json",
+          "seed": 5002,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 17.753,
+            "yPeng": 38.953
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "kWang",
+      "seed_a": 42,
+      "seed_b": 5002,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 0,
+      "a_seconds": 26.003,
+      "b_seconds": 1.35,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+          "seed": 42,
+          "black": "yPeng",
+          "white": "kWang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 20.958,
+            "kWang": 1.051
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/kWang-black-vs-yPeng-white-s5002.json",
+          "seed": 5002,
+          "black": "kWang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "kWang": 0.299,
+            "yPeng": 5.045
+          }
+        }
+      ]
+    },
+    {
+      "a": "zhZhang",
+      "b": "kWang",
+      "seed_a": 42,
+      "seed_b": 5002,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 33.889,
+      "b_seconds": 7.265,
+      "winner": "kWang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/zhZhang-black-vs-kWang-white-s42.json",
+          "seed": 42,
+          "black": "zhZhang",
+          "white": "kWang",
+          "winner": "kWang",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 16.716,
+            "kWang": 3.549
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/kWang-black-vs-zhZhang-white-s5002.json",
+          "seed": 5002,
+          "black": "kWang",
+          "white": "zhZhang",
+          "winner": "zhZhang",
+          "draw": true,
+          "seconds": {
+            "kWang": 3.716,
+            "zhZhang": 17.173
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 2026,
+      "seed_b": 31,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 88.389,
+      "b_seconds": 34.055,
+      "winner": "zhZhang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-zhZhang-white-s2026.json",
+          "seed": 2026,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "zhZhang",
+          "draw": true,
+          "seconds": {
+            "yPeng": 52.915,
+            "zhZhang": 16.826
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/zhZhang-black-vs-yPeng-white-s31.json",
+          "seed": 31,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 17.229,
+            "yPeng": 35.474
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "kWang",
+      "seed_a": 2026,
+      "seed_b": 31,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 90.009,
+      "b_seconds": 6.825,
+      "winner": "kWang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s2026.json",
+          "seed": 2026,
+          "black": "yPeng",
+          "white": "kWang",
+          "winner": "kWang",
+          "draw": true,
+          "seconds": {
+            "yPeng": 56.084,
+            "kWang": 3.378
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/kWang-black-vs-yPeng-white-s31.json",
+          "seed": 31,
+          "black": "kWang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "kWang": 3.447,
+            "yPeng": 33.925
+          }
+        }
+      ]
+    },
+    {
+      "a": "zhZhang",
+      "b": "kWang",
+      "seed_a": 2026,
+      "seed_b": 31,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 33.609,
+      "b_seconds": 6.957,
+      "winner": "kWang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/zhZhang-black-vs-kWang-white-s2026.json",
+          "seed": 2026,
+          "black": "zhZhang",
+          "white": "kWang",
+          "winner": "kWang",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 16.529,
+            "kWang": 3.445
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/kWang-black-vs-zhZhang-white-s31.json",
+          "seed": 31,
+          "black": "kWang",
+          "white": "zhZhang",
+          "winner": "zhZhang",
+          "draw": true,
+          "seconds": {
+            "kWang": 3.512,
+            "zhZhang": 17.08
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "zhZhang",
+      "seed_a": 51,
+      "seed_b": 79,
+      "a_wins": 2,
+      "b_wins": 0,
+      "draws": 0,
+      "a_seconds": 12.385,
+      "b_seconds": 3.578,
+      "winner": "yPeng",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-zhZhang-white-s51.json",
+          "seed": 51,
+          "black": "yPeng",
+          "white": "zhZhang",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "yPeng": 6.14,
+            "zhZhang": 1.814
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/zhZhang-black-vs-yPeng-white-s79.json",
+          "seed": 79,
+          "black": "zhZhang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": false,
+          "seconds": {
+            "zhZhang": 1.764,
+            "yPeng": 6.245
+          }
+        }
+      ]
+    },
+    {
+      "a": "yPeng",
+      "b": "kWang",
+      "seed_a": 51,
+      "seed_b": 79,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 66.719,
+      "b_seconds": 7.267,
+      "winner": "kWang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s51.json",
+          "seed": 51,
+          "black": "yPeng",
+          "white": "kWang",
+          "winner": "kWang",
+          "draw": true,
+          "seconds": {
+            "yPeng": 42.943,
+            "kWang": 3.531
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/kWang-black-vs-yPeng-white-s79.json",
+          "seed": 79,
+          "black": "kWang",
+          "white": "yPeng",
+          "winner": "yPeng",
+          "draw": true,
+          "seconds": {
+            "kWang": 3.736,
+            "yPeng": 23.776
+          }
+        }
+      ]
+    },
+    {
+      "a": "zhZhang",
+      "b": "kWang",
+      "seed_a": 51,
+      "seed_b": 79,
+      "a_wins": 1,
+      "b_wins": 1,
+      "draws": 2,
+      "a_seconds": 34.78,
+      "b_seconds": 7.532,
+      "winner": "kWang",
+      "games": [
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/zhZhang-black-vs-kWang-white-s51.json",
+          "seed": 51,
+          "black": "zhZhang",
+          "white": "kWang",
+          "winner": "kWang",
+          "draw": true,
+          "seconds": {
+            "zhZhang": 15.809,
+            "kWang": 3.5
+          }
+        },
+        {
+          "file": "candidates/results/2026-12-03/three-way-spread/games/kWang-black-vs-zhZhang-white-s79.json",
+          "seed": 79,
+          "black": "kWang",
+          "white": "zhZhang",
+          "winner": "zhZhang",
+          "draw": true,
+          "seconds": {
+            "kWang": 4.032,
+            "zhZhang": 18.971
+          }
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "name": "kWang",
+      "points": 5.0,
+      "match_wins": 5,
+      "match_draws": 0,
+      "game_wins": 5,
+      "game_draws": 5,
+      "seconds": 37.196
+    },
+    {
+      "rank": 2,
+      "name": "zhZhang",
+      "points": 2.0,
+      "match_wins": 2,
+      "match_draws": 0,
+      "game_wins": 5,
+      "game_draws": 5,
+      "seconds": 175.591
+    },
+    {
+      "rank": 3,
+      "name": "yPeng",
+      "points": 2.0,
+      "match_wins": 2,
+      "match_draws": 0,
+      "game_wins": 8,
+      "game_draws": 4,
+      "seconds": 369.09299999999996
+    }
+  ]
+}

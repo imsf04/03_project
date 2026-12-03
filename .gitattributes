@@ -1,3 +1,4 @@
 # Course markers and supplied code include significant trailing spaces.
 /gomoku.py -text whitespace=cr-at-eol,-blank-at-eol
 /archive/players/*.py -text whitespace=cr-at-eol,-blank-at-eol
+/candidates/*.py -text whitespace=cr-at-eol,-blank-at-eol
