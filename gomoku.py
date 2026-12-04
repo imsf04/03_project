@@ -327,7 +327,7 @@ def best_move(state, color):
         Threes extend a two-stone window, crosses do so on multiple axes.
         """
         empty = full_mask & ~(own | other)
-        wins = fours = doubles = threes = crosses = 0
+        wins = fours = doubles = threes = crosses = open3 = open3_cross = 0
         live_count = live_cells = potential = 0
         for edges, starts, s1, s2, s3, s4, s5, end_edges in swar_dirs:
             blocked = (
@@ -359,7 +359,10 @@ def best_move(state, color):
             if mode == "score":
                 live_count += live.bit_count()
                 potential += (live & ones & ~(twos | high)).bit_count()
-                potential += 6 * (live & twos & ~ones).bit_count()
+                if two := live & twos & ~ones:
+                    potential += 6 * two.bit_count()
+                    if o3 := two & (two >> s1) & ~own & ~(own >> s5):
+                        open3 |= ((o3 << s1) | (o3 << s2) | (o3 << s3) | (o3 << s4)) & empty
             elif mode != "threats":
                 if mode == "root":
                     live_count += live.bit_count()
@@ -372,6 +375,10 @@ def best_move(state, color):
                     ) & empty
                     crosses |= threes & points
                     threes |= points
+                    if o3 := two & (two >> s1) & ~own & ~(own >> s5):
+                        o3_pts = ((o3 << s1) | (o3 << s2) | (o3 << s3) | (o3 << s4)) & empty
+                        open3_cross |= open3 & o3_pts
+                        open3 |= o3_pts
         return (
             wins & empty,
             fours,
@@ -381,6 +388,8 @@ def best_move(state, color):
             live_count,
             live_cells & empty,
             potential,
+            open3,
+            open3_cross,
         )
 
     def iter_bits(mask: int):
@@ -446,6 +455,8 @@ def best_move(state, color):
         my_live_cnt,
         my_live_cells,
         _,
+        my_open3,
+        my_open3_cross,
     ) = analyze(bb_me, bb_opp, "root")
     if my_wins:
         return divmod((my_wins & -my_wins).bit_length() - 1, nc)
@@ -458,6 +469,8 @@ def best_move(state, color):
         opp_crosses,
         opp_live_cnt,
         opp_live_cells,
+        opp_open3,
+        _,
         _,
     ) = analyze(bb_opp, bb_me, "root")
     if opp_wins:
@@ -612,26 +625,29 @@ def best_move(state, color):
     ) -> tuple[list[int], list[float], int, int]:
         emp = full_mask & ~(b_cur | b_other)
         if is_root:
-            c_fours, c_doubles, c_threes, c_crosses = (
+            c_fours, c_doubles, c_threes, c_crosses, c_open3, c_open3_cross = (
                 my_fours,
                 my_doubles,
                 my_threes,
                 my_crosses,
+                my_open3,
+                my_open3_cross,
             )
-            o_fours, o_doubles, o_threes, o_builders = (
+            o_fours, o_doubles, o_threes, o_builders, o_open3 = (
                 opp_fours,
                 opp_doubles,
                 opp_threes,
                 opp_builders,
+                opp_open3,
             )
             urgent = urgent_def_mask
             endgame = b_live_cells if cur_color == -1 and b_live_cnt <= 35 else 0
             allowed = root_allowed
         else:
             # Evaluate the side to play once at expansion, also in reused subtrees.
-            c_wins, c_fours, c_doubles, c_threes, c_crosses = analyze(
-                b_cur, b_other, "builders"
-            )[:5]
+            c_res = analyze(b_cur, b_other, "builders")
+            c_wins, c_fours, c_doubles, c_threes, c_crosses = c_res[:5]
+            c_open3, c_open3_cross = c_res[8], c_res[9]
             if c_wins:
                 return [], [], 1, 0
             o_wins, o_fours, o_doubles = analyze(b_other, b_cur)[:3]
@@ -646,7 +662,7 @@ def best_move(state, color):
                 allowed = fork_replies(o_doubles, b_other, b_cur, c_fours, emp)
                 if not allowed:
                     return [], [], -1, 0
-            o_threes = o_builders = urgent = endgame = 0
+            o_threes = o_builders = o_open3 = urgent = endgame = 0
 
         cand_mask = allowed
         if allowed == emp:
@@ -673,12 +689,18 @@ def best_move(state, color):
                 score += attack_double if bit & c_doubles else attack_four
             if bit & o_fours:
                 score += block_double if bit & o_doubles else block_four
-            if bit & c_threes:
+            if bit & c_open3:
                 if bit & c_fours:
-                    score += 2.5
-                score += 2.1 if bit & c_crosses else 0.65
-            if bit & o_threes:
-                score += 2.8 if bit & o_builders else 0.70
+                    score += 4.2 if cur_color == 1 else 2.8
+                score += (3.6 if bit & c_open3_cross else 2.2) if cur_color == 1 else (2.4 if bit & c_open3_cross else 1.3)
+            elif bit & c_threes:
+                if bit & c_fours:
+                    score += 2.2
+                score += 1.8 if bit & c_crosses else 0.45
+            if bit & o_open3:
+                score += 3.2 if cur_color == -1 else 2.0
+            elif bit & o_threes:
+                score += 2.5 if bit & o_builders else 0.55
             if bit & urgent:
                 score += 8.5
             if bit & endgame:
@@ -816,12 +838,12 @@ def best_move(state, color):
                 root.inherit(previous)
 
     def evaluate_cutoff(b_cur: int, b_other: int, cur_color: int) -> float:
-        c_wins, c_fours, c_doubles, _, _, c_live, _, c_potential = analyze(
+        c_wins, c_fours, c_doubles, _, _, c_live, _, c_potential, c_open3, _ = analyze(
             b_cur, b_other, "score"
         )
         if c_wins:
             return 0.96
-        o_wins, o_fours, o_doubles, _, _, o_live, _, o_potential = analyze(
+        o_wins, o_fours, o_doubles, _, _, o_live, _, o_potential, o_open3, _ = analyze(
             b_other, b_cur, "score"
         )
         if o_wins & (o_wins - 1):
@@ -835,6 +857,7 @@ def best_move(state, color):
         diff = (
             1.70 * (c_doubles.bit_count() - o_doubles.bit_count())
             + 0.38 * (c_fours.bit_count() - o_fours.bit_count())
+            + 0.25 * (c_open3.bit_count() - o_open3.bit_count())
             + 0.014 * (c_potential - o_potential)
             + draw_bias
         )
