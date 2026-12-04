@@ -469,8 +469,8 @@ def best_move(state, color):
         opp_crosses,
         opp_live_cnt,
         opp_live_cells,
-        opp_open3,
         _,
+        opp_open3,
         _,
     ) = analyze(bb_opp, bb_me, "root")
     if opp_wins:
