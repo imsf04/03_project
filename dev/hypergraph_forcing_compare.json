@@ -1,0 +1,380 @@
+[
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      7,
+      3
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "no proof",
+    "nodes": 749,
+    "strict_nodes": 2
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      7,
+      5
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 767,
+    "strict_nodes": 7
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      10,
+      0
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 749,
+    "strict_nodes": 9
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      11,
+      1
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 749,
+    "strict_nodes": 9
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      15,
+      2
+    ],
+    "v6_kind": "double-win",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 1,
+    "strict_nodes": 1
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      7,
+      8
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "proven",
+    "nodes": 3581,
+    "strict_nodes": 5
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      8,
+      8
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "proven",
+    "nodes": 3540,
+    "strict_nodes": 791
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      10,
+      6
+    ],
+    "v6_kind": "double-win",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 1,
+    "strict_nodes": 1
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      10,
+      10
+    ],
+    "v6_kind": "double-win",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 1,
+    "strict_nodes": 1
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      13,
+      11
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 351,
+    "strict_nodes": 7
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      14,
+      12
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 351,
+    "strict_nodes": 7
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      10,
+      1
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "aborted",
+    "nodes": 4063,
+    "strict_nodes": 3093
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      10,
+      2
+    ],
+    "v6_kind": "double-win",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 1,
+    "strict_nodes": 1
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      2,
+      8
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "aborted",
+    "nodes": 3666,
+    "strict_nodes": 2775
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      3,
+      6
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "no proof",
+    "nodes": 2581,
+    "strict_nodes": 2
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      6,
+      8
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "no proof",
+    "nodes": 3701,
+    "strict_nodes": 2
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      3,
+      6
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "no proof",
+    "nodes": 3735,
+    "strict_nodes": 2
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      3,
+      7
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "aborted",
+    "nodes": 4515,
+    "strict_nodes": 3300
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      4,
+      12
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "proven",
+    "nodes": 4471,
+    "strict_nodes": 1583
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      5,
+      11
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "proven",
+    "nodes": 4500,
+    "strict_nodes": 1589
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      6,
+      8
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 3315,
+    "strict_nodes": 271
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      4,
+      12
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "aborted",
+    "nodes": 4273,
+    "strict_nodes": 3261
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      5,
+      11
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "aborted",
+    "nodes": 4263,
+    "strict_nodes": 3225
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      6,
+      8
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 2187,
+    "strict_nodes": 1515
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      6,
+      8
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 2777,
+    "strict_nodes": 1273
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      5,
+      9
+    ],
+    "v6_kind": "vcf",
+    "hypergraph": "aborted",
+    "strict": "proven",
+    "nodes": 4335,
+    "strict_nodes": 1447
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      4,
+      8
+    ],
+    "v6_kind": "double-win",
+    "hypergraph": "proven",
+    "strict": "proven",
+    "nodes": 1,
+    "strict_nodes": 1
+  }
+]

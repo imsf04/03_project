@@ -1,0 +1,378 @@
+\documentclass[10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.0cm,top=1.9cm,bottom=1.8cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{accent}{HTML}{1F3A5F}
+\definecolor{muted}{HTML}{555555}
+
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.2pt}
+\linespread{1.02}
+\setlist[itemize]{leftmargin=1.4em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\pagestyle{plain}
+
+\newcommand{\bb}[1]{\texttt{#1}}
+\newcommand{\R}{\mathbb{R}}
+
+\begin{document}
+
+\begin{center}
+{\small\color{muted} MSDM5002 Fall 2026 \quad$\cdot$\quad Final Project Report}\\[5pt]
+{\LARGE\bfseries\color{accent} Gomoku with MCTS and Threat-Based Tactics}\\[7pt]
+{\large PENG, You \quad 21360635 \quad Group 8}\\[2pt]
+{\small\color{muted} December 2026}
+\end{center}
+
+\vspace{-4pt}
+\hrule
+\vspace{4pt}
+
+\section{Problem, state, and the exact-five rule}
+
+The board is a $17\times 13$ grid. Let
+\[
+V=\{(r,c):0\le r<17,\;0\le c<13\},\qquad |V|=221.
+\]
+Two horizontally or vertically adjacent points are joined independently with probabilities
+$0.85$ and $0.70$; diagonal adjacency is always present. The resulting graph is
+$G=(V,E)$, and a \emph{window} is a five-vertex connected path
+$\omega=(v_0,\dots,v_4)$ with $\{v_i,v_{i+1}\}\in E$ for $i=0,\dots,3$.
+A state is
+\[
+s=(b,w,e_H,e_V),
+\]
+where $b,w:V\to\{0,1\}$ are the Black and White bitboards, and $e_H,e_V$ are the
+horizontal and vertical edge masks. Black moves first.
+
+A player wins only by occupying all five vertices of a window, and the five stones
+must be the whole connected run: six or more connected stones do not count. Formally,
+a completed window $\omega$ is legal only if neither end can be extended by a
+connected stone of the same colour. The implementation encodes this by compiling
+only five-cell runs whose two endpoint neighbours are not part of the same connected
+run; this is the \emph{overline guard}. A full board with no legal winning window is a
+draw, and under the course rules a draw is scored as a White win.
+
+Because the graph is random, the program cannot use fixed rows, columns, or
+diagonals. A candidate is legal only if its five cells are connected through the
+actual edge masks. All higher-level logic therefore operates on the set
+\[
+\mathcal{W}=\{\omega\subset V:\omega\text{ is a connected path of length }4\},
+\]
+which is compiled once per state geometry. In the positions we measured,
+$|\mathcal{W}|=325$; the exact number depends on the random edges.
+
+\section{Bitboard representation and incremental windows}
+
+For a colour $X\in\{B,W\}$, let $X\subseteq V$ be its set of stones and let
+$\mathrm{bits}(X)\in\{0,1\}^{|V|}$ be the corresponding integer. The empty set is
+$E=V\setminus(B\cup W)$. The horizontal and vertical edge masks are also integers,
+and a helper $\bb{conn}(u,v)$ tests whether two adjacent points are joined.
+The diagonal moves are always connected.
+
+The program stores the window incidence
+\[
+I(v)=\{\omega\in\mathcal{W}:v\in\omega\}.
+\]
+When a stone is placed at $v$, only the windows in $I(v)$ can change their counts;
+all other windows keep their previous counts. This is the main reason the program
+can score many candidates in a five-second budget: the update is local, and the
+search never scans the full board for every move.
+
+For a window $\omega$, define
+\[
+a_\omega=|B\cap\omega|,\qquad d_\omega=|W\cap\omega|.
+\]
+A window is \emph{black-live} if $d_\omega=0$, and \emph{white-live} if
+$a_\omega=0$. A black win point is an empty $v$ such that placing Black at $v$
+completes a legal black window; white win points are defined symmetrically.
+
+\section{Threat algebra: from counts to forcing sets}
+
+The threat analysis is deliberately expressed as sets of completion points, not as a
+single scalar score. For a player $X$ and a live window $\omega$ with
+$|X\cap\omega|=4$, let $c(\omega)$ be its unique empty point. For a set of live
+windows $S$, the attacker's \emph{completion set} is
+\[
+C(S)=\{c(\omega):\omega\in S\}.
+\]
+If $|C(S)|=1$, the defender can block all threats in $S$ with one move. If the
+minimal hitting set of the completion sets has size greater than one, no single
+defender move covers every threat: this is the precise sense in which a double
+threat is forcing.
+
+The program classifies a position using the following sets.
+
+\begin{itemize}
+\item $\mathrm{Win}_X$: empty points that complete a legal five immediately.
+\item $\mathrm{Four}_X$: empty points that create at least one new four (a
+      four is a live window with four $X$ stones and one empty completion point).
+\item $\mathrm{Double}_X$: empty points that create two or more fours whose
+      completion points cannot be covered by one defender move. If two fours share
+      the same completion point, they count as one threat, not a double four.
+\item $\mathrm{Three}_X$: empty points that create an open three, i.e.\ a position
+      from which the attacker has two distinct ways to make a four and the defender
+      cannot stop both with one move. The final version also records open-three
+      crossing points.
+\item $\mathrm{Cross}_X$: points that take part in two threat lines at once
+      (a four and a three, or two threes); they are candidate ordering hints, not
+      proofs by themselves.
+\end{itemize}
+
+The distinction between a \emph{four} and a \emph{double-four entry} is essential.
+Placing a stone at a double-four entry is not itself a win. It creates two fours
+only after the opponent has moved; the opponent may simply occupy the shared
+completion point if one exists. In the implementation, the check is therefore
+``minimal hitting set size $>1$'', not ``count of fours $\ge 2$''. This is also why
+the early versions' static double-four score was too optimistic.
+
+\section{Monte Carlo tree search}
+
+MCTS builds a partial tree by repeating four operations: selection, expansion,
+simulation, and backpropagation. The tree stores, for each node $s$ and action $a$,
+a value estimate $Q(s,a)$, a visit count $N(s,a)$, and a prior $P(s,a)$. Selection
+uses the PUCT rule
+\[
+a^\ast=\arg\max_a\left[
+Q(s,a)+c_{\mathrm{puct}}\,P(s,a)\frac{\sqrt{N(s)}}{1+N(s,a)}
+\right].
+\]
+The first term exploits good estimates; the second explores actions with high prior
+but few visits. After expansion, a short tactical rollout produces a value
+$z\in[0,1]$, and the value is backed up along the path. RAVE/AMAF updates also
+credit moves that occurred in the rollout, which speeds up the estimate of forcing
+moves. The final move is the most-visited child, not the child with the highest
+single simulation.
+
+A plain random MCTS is a poor Gomoku player: the branching factor is 221, and a
+short random playout rarely sees a forcing sequence. Our search therefore uses:
+\begin{enumerate}
+\item a compact bitboard state and incremental window counts;
+\item tactical priors from the threat analysis;
+\item a tactical rollout of at most 12 plies, which checks immediate wins and
+      forced blocks before playing a heuristic move;
+\item a root-level VCF check and a White pairing construction before the tree is
+      allowed to decide;
+\item a time budget of 1.15--2.40 seconds depending on the game phase, with an
+      early stop at 384 iterations or as soon as a proven move is found.
+\end{enumerate}
+The five-second course limit is a hard ceiling; the 2.4-second budget leaves room
+for the tactical checks and for Python overhead. The implementation never sleeps
+to fill the budget: a position that is tactically decided returns early.
+
+\section{The proof layer}
+
+\subsection{VCF search}
+
+A \emph{VCF} (victory by continuous fours) is a sequence in which the attacker
+creates a four at every move. The defender must answer each four, so the attacker
+keeps the initiative. The search is a depth-first proof attempt:
+\[
+\bb{VCF}(A,D,\text{depth})=
+\begin{cases}
+\text{win}, & \text{if } A \text{ has a legal five now},\\
+\text{win}, & \text{if } A \text{ has two distinct win points},\\
+\text{search }A\text{'s fours}, & \text{otherwise}.
+\end{cases}
+\]
+For each attacker four, the defender's legal replies are the completion point plus
+any counter-four that creates a win threat. If the defender has a counter-four, the
+line is not accepted unless the attacker can ignore it and still win. The routine is
+bounded by a node count and a wall-clock deadline; a negative result means ``not
+proved within the budget'', not ``no win exists''. This distinction is important:
+we never turn an aborted search into a claim of invalidity.
+
+\subsection{The White pairing argument}
+
+The strongest structural result in the program is the White pairing. A
+\emph{pairing} is a set of disjoint unordered pairs of empty points
+\[
+M=\{\{u_i,v_i\}\}_{i=1}^{m},\qquad u_i,v_i\in E,\quad \{u_i\}\cap\{v_j\}=\emptyset
+\text{ for }i\ne j.
+\]
+A black-live window is \emph{covered} if it contains both endpoints of some pair.
+The program attempts to build $M$ so that every black-live window is covered.
+
+\begin{quote}
+\textbf{Proposition.} If, before Black's move, every black-live window is covered
+by a pairing $M$, and White answers a Black move at one endpoint of a pair by
+playing the other endpoint, then Black cannot complete a legal five.
+\end{quote}
+
+\begin{proof}[Proof sketch]
+Suppose Black completes a window $\omega$. Since $\omega$ was black-live before the
+move, it is covered by some pair $\{u,v\}\subseteq\omega$. Black's move can occupy at
+most one of $u,v$; the other is empty and is White's reply. Therefore White occupies
+the other endpoint before Black's next move, so $\omega$ can never become all black.
+The argument holds after every Black move as long as White can restore a cover.
+\end{proof}
+
+If the cover is complete, the game ends in a draw, which the rules score as a White
+win. The construction is greedy and may fail to cover every window; in that case the
+program falls back to ordinary search. The pairing is therefore a conditional proof,
+not a claim that White always draws. It is also the reason White is much more stable
+than Black: White has a structural plan, while Black's attack is a heuristic over
+fours, open threes, and MCTS values.
+
+\subsection{Root pipeline}
+
+The root of \bb{best\_move} runs a fixed sequence before the main tree search:
+\begin{enumerate}
+\item opening and symmetry handling;
+\item immediate win points for either side;
+\item White pairing, if the program is White and a cover exists;
+\item VCF with a small deadline;
+\item double-four and open-three candidate construction;
+\item MCTS with tactical rollouts and time budget.
+\end{enumerate}
+The order matters: a proof or a forced block is cheaper and more reliable than a
+tree search. The VCF and pairing checks are also the reason the program can return
+quickly in forced positions and still spend most of the budget on the middle game.
+
+\section{Final strategy, versions, and engineering}
+
+The final \bb{gomoku.py} is a single skeleton-compliant file. It imports only
+\bb{pygame}, \bb{numpy}, and \bb{time}; the three editable regions
+(\bb{main}, \bb{best\_move}, \bb{check\_result}) are the only modified parts; the
+protected bytes are unchanged; the file keeps CRLF line endings and passes the
+course skeleton checker.
+
+The version history is summarized in Table~\ref{tab:versions}. V3 introduced the
+bitboard and VCF layer. V4 added threat intersections and a hypergraph-style
+evaluation. V5 added defensive checks against the opponent's VCF and phased time
+budgets. V6 reorganized the threat analysis, added the White pairing and root-level
+fork handling, and became the base for the final submission. The final step added
+open-three detection to the analysis, candidate ordering, and leaf evaluation; this
+was kept as a small, isolated change so that it could be tested and reverted
+independently.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}l X X@{}}
+\toprule
+Version & Main addition & Main limitation \\
+\midrule
+V3 & bitboards; VCF; first PUCT tree & static threat score; counter-attacks missed \\
+V4 & threat intersections; hypergraph evaluation & 12-ply simulation overestimates double threats \\
+V5 & opponent-VCF defence; phased budgets & role/ordering bug in one test line \\
+V6 & White pairing; fork replies; reorganized analysis & Black attack still heuristic; wall-clock variance \\
+Final & V6 + open-three detection & no formal proof for Black \\
+\bottomrule
+\end{tabularx}
+\caption{Internal version history.}
+\label{tab:versions}
+\end{table}
+
+In the internal evaluation, V6 played 20 matches (40 games) against V5 and won all
+20 matches; White won 10/10 games, and Black won 11/20 games across the two batches.
+The total thinking time was lower in both batches, and the longest single move was
+2.403 seconds. These numbers are evidence for the V6/V5 comparison, not a claim of
+strength against arbitrary opponents. Wang Ke and Zhang Zihan each built an
+independent version; those versions were used as external candidates in the group
+PK, so the final choice was not based only on V6 playing itself. The final match
+sample also showed the main remaining weakness: against a defender that does not
+make a mistake, Black often reaches a drawn board, and the time tie-break can then
+decide the match.
+
+\section{My contribution}
+
+I built the project infrastructure and the final algorithm. On the infrastructure
+side I set up the repository and development tools, wrote the reproducible match
+runner \bb{dev/arena.py}, and built the group PK tool \bb{dev/pk.py}. The runner
+loads any candidate file, fixes the seed, plays with the course \bb{check\_result},
+and records every move and its thinking time. The PK tool runs colour-swapped pairs,
+aggregates match points, and writes JSON and Markdown summaries. I also set up the
+submission CI, the skeleton byte check, and the release workflow that produces the
+single \bb{gomoku.py} attachment.
+
+On the algorithm side I implemented the bitboard and connectivity layer, the
+connected-window compilation, the threat analysis, the VCF search, the White
+pairing, and the integration of these pieces into the MCTS root. I ran the profiling
+and the controlled comparisons: V6 against V5, the six-game and twenty-game
+candidate evaluations, the fixed-iteration probes, and the open-three experiment.
+I kept negative-result notes when an idea did not survive testing, so the group
+could stop spending time on it. Wei Yichen and I completed the final version
+together; his review of V3--V6 led to several concrete optimizations, and he took
+part in testing and in building the arena and experiment tooling. Wang Ke and
+Zhang Zihan each produced an independent algorithm version, which became the
+external candidates in our group PK.
+
+\clearpage
+\section{Division of labour and peer evaluation}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+\toprule
+Member & Main contribution \\
+\midrule
+PENG, You & Project infrastructure; bitboard/connectivity, threat analysis, VCF, White pairing, MCTS integration; final algorithm and release. \\
+WEI, Yichen & Optimization suggestions across V3--V6; testing and arena/experiment support; joint work on the final version. \\
+WANG, Ke & Independent algorithm version, used as a candidate and benchmark in the group PK. \\
+ZHANG, Zihan & Independent algorithm version, used as a candidate and benchmark in the group PK. \\
+\bottomrule
+\end{tabularx}
+\caption{Division of labour.}
+\end{table}
+
+We did not assign a rigid percentage to each person. The work was split by area and
+the integration points were reviewed together. All four members attended the working
+sessions, delivered their parts, and took part in the final comparison and debugging.
+
+The table below gives my participation score for each groupmate on a $0$--$5$ scale.
+I have not scored myself; the table covers my groupmates only.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lc@{}}
+\toprule
+Groupmate & Score (0--5) \\
+\midrule
+WANG, Ke & 5 \\
+WEI, Yichen & 5 \\
+ZHANG, Zihan & 5 \\
+\bottomrule
+\end{tabular}
+\caption{Peer evaluation.}
+\end{table}
+
+All three were active throughout the project. Wang Ke and Zhang Zihan built their own
+versions and let us test against them; Wei Yichen contributed to the algorithm
+review, the test setup, and the final integration. I give all of them 5 because each
+person did the work they owned and helped the group finish the submission.
+
+\section{Reflections}
+
+The project changed how I think about MCTS. The tree search is not the whole
+strategy; it is the part that decides where to spend attention. In this game the most
+valuable attention was on forcing moves and on the White pairing, not on adding more
+rollouts. The pairing is a good example: a small structural argument can be stronger
+than a large evaluation function, provided that the implementation respects the
+random edge graph and the exact-five rule.
+
+The other lesson was about measurement. We kept a reproducible arena, fixed seeds,
+and negative-result notes, so a promising idea could be rejected before it became
+part of the submission. Not every experiment worked, and this report does not pretend
+that it did. The final program is the version that survived those checks: a
+skeleton-compliant single file, a White pairing that is difficult to break, and a
+Black attack that is practical but still heuristic.
+
+\vspace{8pt}
+{\small\color{muted} PENG, You \quad$\cdot$\quad 21360635 \quad$\cdot$\quad Group 8}
+
+\end{document}

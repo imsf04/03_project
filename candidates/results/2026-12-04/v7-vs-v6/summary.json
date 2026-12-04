@@ -1,0 +1,84 @@
+{
+  "games": [
+    {
+      "label": "v6-black",
+      "seed": 8101,
+      "winner": -1,
+      "moves": 221,
+      "v7_s": 18.446041121020244,
+      "v6_s": 39.92235292598707,
+      "max_move_s": 2.361175884001568,
+      "file": "candidates/results/2026-12-04/v7-vs-v6/v6-black-s8101.json"
+    },
+    {
+      "label": "v7-black",
+      "seed": 8101,
+      "winner": -1,
+      "moves": 221,
+      "v7_s": 27.305730250984197,
+      "v6_s": 30.709468009030388,
+      "max_move_s": 2.357884961002128,
+      "file": "candidates/results/2026-12-04/v7-vs-v6/v7-black-s8101.json"
+    },
+    {
+      "label": "v6-black",
+      "seed": 8102,
+      "winner": -1,
+      "moves": 221,
+      "v7_s": 8.872996800007968,
+      "v6_s": 52.46214410800894,
+      "max_move_s": 2.3783741099978215,
+      "file": "candidates/results/2026-12-04/v7-vs-v6/v6-black-s8102.json"
+    },
+    {
+      "label": "v7-black",
+      "seed": 8102,
+      "winner": -1,
+      "moves": 221,
+      "v7_s": 25.092551692996494,
+      "v6_s": 38.898153227000876,
+      "max_move_s": 2.2529002010014665,
+      "file": "candidates/results/2026-12-04/v7-vs-v6/v7-black-s8102.json"
+    },
+    {
+      "label": "v6-black",
+      "seed": 8103,
+      "winner": -1,
+      "moves": 221,
+      "v7_s": 18.923556022997218,
+      "v6_s": 37.798654729998816,
+      "max_move_s": 2.4016159780003363,
+      "file": "candidates/results/2026-12-04/v7-vs-v6/v6-black-s8103.json"
+    },
+    {
+      "label": "v7-black",
+      "seed": 8103,
+      "winner": -1,
+      "moves": 221,
+      "v7_s": 38.16961659399749,
+      "v6_s": 24.385371357981057,
+      "max_move_s": 2.4018205640022643,
+      "file": "candidates/results/2026-12-04/v7-vs-v6/v7-black-s8103.json"
+    }
+  ],
+  "matches": [
+    {
+      "seed": 8101,
+      "v7_s": 45.75177137200444,
+      "v6_s": 70.63182093501746,
+      "time_winner": "v7"
+    },
+    {
+      "seed": 8102,
+      "v7_s": 33.96554849300446,
+      "v6_s": 91.36029733500982,
+      "time_winner": "v7"
+    },
+    {
+      "seed": 8103,
+      "v7_s": 57.09317261699471,
+      "v6_s": 62.18402608797987,
+      "time_winner": "v7"
+    }
+  ]
+}

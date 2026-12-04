@@ -1,0 +1,74 @@
+[
+  {
+    "label": "spike-black",
+    "seed": 8101,
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "spike_s": 36.627402081987384,
+    "v6_s": 29.877762408043054,
+    "max_move_s": 2.290427292999084,
+    "wall_s": 66.62554475199795,
+    "file": "candidates/results/2026-12-04/8ply-vs-v6/spike-black-s8101.json"
+  },
+  {
+    "label": "v6-black",
+    "seed": 8101,
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "spike_s": 29.185859565997816,
+    "v6_s": 47.34761229897049,
+    "max_move_s": 2.3995156819983094,
+    "wall_s": 76.64183336900169,
+    "file": "candidates/results/2026-12-04/8ply-vs-v6/v6-black-s8101.json"
+  },
+  {
+    "label": "spike-black",
+    "seed": 8102,
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "spike_s": 36.02256800597024,
+    "v6_s": 27.6335490949823,
+    "max_move_s": 2.3580882380010735,
+    "wall_s": 63.76724427999943,
+    "file": "candidates/results/2026-12-04/8ply-vs-v6/spike-black-s8102.json"
+  },
+  {
+    "label": "v6-black",
+    "seed": 8102,
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "spike_s": 30.088134758996603,
+    "v6_s": 43.63500945401756,
+    "max_move_s": 2.3877807110002323,
+    "wall_s": 73.84384229100033,
+    "file": "candidates/results/2026-12-04/8ply-vs-v6/v6-black-s8102.json"
+  },
+  {
+    "label": "spike-black",
+    "seed": 8103,
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "spike_s": 34.43570940399513,
+    "v6_s": 23.469177521044912,
+    "max_move_s": 2.380462630997499,
+    "wall_s": 58.020048026999575,
+    "file": "candidates/results/2026-12-04/8ply-vs-v6/spike-black-s8103.json"
+  },
+  {
+    "label": "v6-black",
+    "seed": 8103,
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "spike_s": 30.919916679027665,
+    "v6_s": 42.76270804700471,
+    "max_move_s": 2.3078466810002283,
+    "wall_s": 73.789928795999,
+    "file": "candidates/results/2026-12-04/8ply-vs-v6/v6-black-s8103.json"
+  }
+]

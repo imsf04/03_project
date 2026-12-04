@@ -1,0 +1,98 @@
+[
+  {
+    "seed": 2026,
+    "game": "v6-black",
+    "board_winner": 1,
+    "competition_winner": 1,
+    "moves": 27,
+    "seconds": 7.534
+  },
+  {
+    "seed": 2026,
+    "game": "v6-white",
+    "board_winner": -1,
+    "competition_winner": -1,
+    "moves": 44,
+    "seconds": 8.935
+  },
+  {
+    "seed": 2026,
+    "game": "spike-black",
+    "board_winner": 1,
+    "competition_winner": 1,
+    "moves": 35,
+    "seconds": 5.671
+  },
+  {
+    "seed": 2026,
+    "game": "spike-white",
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "seconds": 44.382
+  },
+  {
+    "seed": 5002,
+    "game": "v6-black",
+    "board_winner": 1,
+    "competition_winner": 1,
+    "moves": 25,
+    "seconds": 4.237
+  },
+  {
+    "seed": 5002,
+    "game": "v6-white",
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "seconds": 44.355
+  },
+  {
+    "seed": 5002,
+    "game": "spike-black",
+    "board_winner": 1,
+    "competition_winner": 1,
+    "moves": 37,
+    "seconds": 17.246
+  },
+  {
+    "seed": 5002,
+    "game": "spike-white",
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "seconds": 38.638
+  },
+  {
+    "seed": 42,
+    "game": "v6-black",
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "seconds": 58.623
+  },
+  {
+    "seed": 42,
+    "game": "v6-white",
+    "board_winner": -1,
+    "competition_winner": -1,
+    "moves": 34,
+    "seconds": 9.564
+  },
+  {
+    "seed": 42,
+    "game": "spike-black",
+    "board_winner": 0,
+    "competition_winner": -1,
+    "moves": 221,
+    "seconds": 40.569
+  },
+  {
+    "seed": 42,
+    "game": "spike-white",
+    "board_winner": -1,
+    "competition_winner": -1,
+    "moves": 28,
+    "seconds": 7.075
+  }
+]
