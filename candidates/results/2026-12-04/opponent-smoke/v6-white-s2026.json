@@ -1,0 +1,877 @@
+{
+ "seed": 2026,
+ "size": [
+  17,
+  13
+ ],
+ "horizontal_edges": [
+  [
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  [
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ ],
+ "vertical_edges": [
+  [
+   true,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  [
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  [
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  [
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  [
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true
+  ],
+  [
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  [
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ]
+ ],
+ "black": {
+  "source": "kWang.py",
+  "sha256": "7250c80b38dd8ac9c34d457fff8efb5fc796c2345c8861ea6f52551ba338e1cb"
+ },
+ "white": {
+  "source": "gomoku.py",
+  "sha256": "2be6b6b52514a34d7da68800f4b3df40980f20d561456a4f69a235f49db7d2b0"
+ },
+ "moves": [
+  {
+   "color": 1,
+   "point": [
+    11,
+    5
+   ],
+   "seconds": 0.03429835599672515
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    4
+   ],
+   "seconds": 0.520171065996692
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    6
+   ],
+   "seconds": 0.03359134199854452
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    3
+   ],
+   "seconds": 1.0575834199989913
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    6
+   ],
+   "seconds": 0.033841475000372157
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    4
+   ],
+   "seconds": 0.80126980899513
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    7
+   ],
+   "seconds": 0.03136820299550891
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    8
+   ],
+   "seconds": 0.08267269500356633
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    6
+   ],
+   "seconds": 0.03221685500466265
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    6
+   ],
+   "seconds": 0.07615692800027318
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    5
+   ],
+   "seconds": 0.03253953300009016
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    7
+   ],
+   "seconds": 0.57071137100138
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    8
+   ],
+   "seconds": 0.03180064200569177
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    6
+   ],
+   "seconds": 0.08966079299716512
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    7
+   ],
+   "seconds": 0.03490655900532147
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    9
+   ],
+   "seconds": 1.782973575995129
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    5
+   ],
+   "seconds": 0.034132494998630136
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    7
+   ],
+   "seconds": 1.1815094319972559
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    7
+   ],
+   "seconds": 0.03053313300188165
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    4
+   ],
+   "seconds": 0.14499405800597742
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    4
+   ],
+   "seconds": 0.03439028399589006
+  },
+  {
+   "color": -1,
+   "point": [
+    15,
+    5
+   ],
+   "seconds": 1.7866988259993377
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    5
+   ],
+   "seconds": 0.035073088998615276
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    3
+   ],
+   "seconds": 9.634799789637327e-05
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    5
+   ],
+   "seconds": 0.03314369899453595
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    5
+   ],
+   "seconds": 6.826599565101787e-05
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    6
+   ],
+   "seconds": 0.032559859995672014
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    3
+   ],
+   "seconds": 0.09723210100491997
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    4
+   ],
+   "seconds": 0.03317058000538964
+  },
+  {
+   "color": -1,
+   "point": [
+    14,
+    3
+   ],
+   "seconds": 0.18818327500048326
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    3
+   ],
+   "seconds": 0.0006322170011117123
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    2
+   ],
+   "seconds": 0.0013838419981766492
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    9
+   ],
+   "seconds": 0.025246065997635014
+  },
+  {
+   "color": -1,
+   "point": [
+    15,
+    8
+   ],
+   "seconds": 6.830100028309971e-05
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    1
+   ],
+   "seconds": 0.022935560999030713
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    1
+   ],
+   "seconds": 0.0005047529994044453
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    0
+   ],
+   "seconds": 0.0005824969994137064
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    1
+   ],
+   "seconds": 8.691500261193141e-05
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    0
+   ],
+   "seconds": 0.0005481850021169521
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    2
+   ],
+   "seconds": 0.00012564500502776355
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    1
+   ],
+   "seconds": 0.0006492449974757619
+  },
+  {
+   "color": -1,
+   "point": [
+    15,
+    4
+   ],
+   "seconds": 7.114199979696423e-05
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    0
+   ],
+   "seconds": 0.004215521999867633
+  },
+  {
+   "color": -1,
+   "point": [
+    16,
+    5
+   ],
+   "seconds": 3.9864004065748304e-05
+  }
+ ],
+ "result": {
+  "board_winner": -1,
+  "competition_winner": -1,
+  "winning_line": [
+   [
+    12,
+    1
+   ],
+   [
+    13,
+    2
+   ],
+   [
+    14,
+    3
+   ],
+   [
+    15,
+    4
+   ],
+   [
+    16,
+    5
+   ]
+  ]
+ }
+}

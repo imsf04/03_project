@@ -1,0 +1,2272 @@
+{
+ "seed": 42,
+ "size": [
+  17,
+  13
+ ],
+ "horizontal_edges": [
+  [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  [
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false
+  ]
+ ],
+ "vertical_edges": [
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  [
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  [
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  [
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  [
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false
+  ],
+  [
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false
+  ]
+ ],
+ "black": {
+  "source": "spike_opponent.py",
+  "sha256": "99d6df6d7b920752e9e2ac147d2e376fdb7ba1d28cde180f02a769bda8980053"
+ },
+ "white": {
+  "source": "kWang.py",
+  "sha256": "7250c80b38dd8ac9c34d457fff8efb5fc796c2345c8861ea6f52551ba338e1cb"
+ },
+ "moves": [
+  {
+   "color": 1,
+   "point": [
+    13,
+    8
+   ],
+   "seconds": 0.003287485997134354
+  },
+  {
+   "color": -1,
+   "point": [
+    7,
+    8
+   ],
+   "seconds": 0.03539284900034545
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    7
+   ],
+   "seconds": 1.0808783969987417
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    8
+   ],
+   "seconds": 0.04056976800347911
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    7
+   ],
+   "seconds": 1.3819547120001516
+  },
+  {
+   "color": -1,
+   "point": [
+    9,
+    8
+   ],
+   "seconds": 0.0352550519965007
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    8
+   ],
+   "seconds": 1.1288264370014076
+  },
+  {
+   "color": -1,
+   "point": [
+    6,
+    6
+   ],
+   "seconds": 0.035081210000498686
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    6
+   ],
+   "seconds": 1.4086757039985969
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    6
+   ],
+   "seconds": 0.03303741699346574
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    8
+   ],
+   "seconds": 0.27633217300171964
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    9
+   ],
+   "seconds": 0.028294233001361135
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    5
+   ],
+   "seconds": 0.23703336100152228
+  },
+  {
+   "color": -1,
+   "point": [
+    8,
+    7
+   ],
+   "seconds": 0.034779011002683546
+  },
+  {
+   "color": 1,
+   "point": [
+    10,
+    4
+   ],
+   "seconds": 0.17773394899995765
+  },
+  {
+   "color": -1,
+   "point": [
+    9,
+    5
+   ],
+   "seconds": 0.0005890440006623976
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    6
+   ],
+   "seconds": 0.2565689100010786
+  },
+  {
+   "color": -1,
+   "point": [
+    9,
+    6
+   ],
+   "seconds": 0.030366377999598626
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    9
+   ],
+   "seconds": 1.6317856320019928
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    7
+   ],
+   "seconds": 0.0300460500002373
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    9
+   ],
+   "seconds": 0.2796875989952241
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    4
+   ],
+   "seconds": 0.035007468999538105
+  },
+  {
+   "color": 1,
+   "point": [
+    10,
+    5
+   ],
+   "seconds": 6.162300269352272e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    7,
+    4
+   ],
+   "seconds": 0.03691170099773444
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    5
+   ],
+   "seconds": 9.852799848886207e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    7,
+    10
+   ],
+   "seconds": 0.03558836699812673
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    9
+   ],
+   "seconds": 8.315000013681129e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    3
+   ],
+   "seconds": 0.036763085998245515
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    9
+   ],
+   "seconds": 1.3206332659974578
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    9
+   ],
+   "seconds": 0.03376127700175857
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    10
+   ],
+   "seconds": 0.26001269900007173
+  },
+  {
+   "color": -1,
+   "point": [
+    14,
+    7
+   ],
+   "seconds": 0.024777554004685953
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    7
+   ],
+   "seconds": 0.21775005000381498
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    8
+   ],
+   "seconds": 0.029779946999042295
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    9
+   ],
+   "seconds": 1.9712651789959637
+  },
+  {
+   "color": -1,
+   "point": [
+    9,
+    7
+   ],
+   "seconds": 0.03140890199574642
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    5
+   ],
+   "seconds": 2.012446879998606
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    6
+   ],
+   "seconds": 0.03368161500111455
+  },
+  {
+   "color": 1,
+   "point": [
+    5,
+    7
+   ],
+   "seconds": 2.124082520000229
+  },
+  {
+   "color": -1,
+   "point": [
+    8,
+    10
+   ],
+   "seconds": 0.02682795799773885
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    9
+   ],
+   "seconds": 0.1936969090020284
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    11
+   ],
+   "seconds": 0.03407862500171177
+  },
+  {
+   "color": 1,
+   "point": [
+    10,
+    10
+   ],
+   "seconds": 0.17939536799531197
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    8
+   ],
+   "seconds": 0.03369492699857801
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    2
+   ],
+   "seconds": 0.2843365749940858
+  },
+  {
+   "color": -1,
+   "point": [
+    8,
+    3
+   ],
+   "seconds": 0.03456101700430736
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    2
+   ],
+   "seconds": 0.21702928799641086
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    11
+   ],
+   "seconds": 0.032844723005837295
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    9
+   ],
+   "seconds": 0.212080375997175
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    7
+   ],
+   "seconds": 0.03253216099983547
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    10
+   ],
+   "seconds": 0.2127517299959436
+  },
+  {
+   "color": -1,
+   "point": [
+    3,
+    5
+   ],
+   "seconds": 0.03252795000298647
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    2
+   ],
+   "seconds": 0.24934169500193093
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    12
+   ],
+   "seconds": 0.03237342100328533
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    8
+   ],
+   "seconds": 1.4151668500053347
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    11
+   ],
+   "seconds": 0.027112607000162825
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    4
+   ],
+   "seconds": 0.541192796001269
+  },
+  {
+   "color": -1,
+   "point": [
+    9,
+    3
+   ],
+   "seconds": 0.032940068005700596
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    3
+   ],
+   "seconds": 0.14446613199834246
+  },
+  {
+   "color": -1,
+   "point": [
+    6,
+    4
+   ],
+   "seconds": 0.03240710200043395
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    2
+   ],
+   "seconds": 2.222211516003881
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    2
+   ],
+   "seconds": 0.0006446650004363619
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    5
+   ],
+   "seconds": 0.4655147349985782
+  },
+  {
+   "color": -1,
+   "point": [
+    15,
+    7
+   ],
+   "seconds": 0.03272465699410532
+  },
+  {
+   "color": 1,
+   "point": [
+    5,
+    4
+   ],
+   "seconds": 0.14239728399843443
+  },
+  {
+   "color": -1,
+   "point": [
+    4,
+    0
+   ],
+   "seconds": 0.032949621992884204
+  },
+  {
+   "color": 1,
+   "point": [
+    5,
+    3
+   ],
+   "seconds": 2.4016130099989823
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    5
+   ],
+   "seconds": 0.03273438500036718
+  },
+  {
+   "color": 1,
+   "point": [
+    4,
+    4
+   ],
+   "seconds": 0.9316116670015617
+  },
+  {
+   "color": -1,
+   "point": [
+    7,
+    1
+   ],
+   "seconds": 0.032977784001559485
+  },
+  {
+   "color": 1,
+   "point": [
+    3,
+    7
+   ],
+   "seconds": 0.7363524090033025
+  },
+  {
+   "color": -1,
+   "point": [
+    4,
+    5
+   ],
+   "seconds": 0.03299831799813546
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    12
+   ],
+   "seconds": 0.8863659449998522
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    7
+   ],
+   "seconds": 0.0340156800011755
+  },
+  {
+   "color": 1,
+   "point": [
+    1,
+    8
+   ],
+   "seconds": 0.5532830820011441
+  },
+  {
+   "color": -1,
+   "point": [
+    14,
+    4
+   ],
+   "seconds": 0.03508278200024506
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    5
+   ],
+   "seconds": 0.4316641420009546
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    5
+   ],
+   "seconds": 0.035517935997631866
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    3
+   ],
+   "seconds": 0.3391009100014344
+  },
+  {
+   "color": -1,
+   "point": [
+    14,
+    6
+   ],
+   "seconds": 0.03296905499882996
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    5
+   ],
+   "seconds": 0.18197594900266267
+  },
+  {
+   "color": -1,
+   "point": [
+    3,
+    2
+   ],
+   "seconds": 0.03348319200449623
+  },
+  {
+   "color": 1,
+   "point": [
+    3,
+    3
+   ],
+   "seconds": 0.46600781500455923
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    3
+   ],
+   "seconds": 0.03348960699804593
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    4
+   ],
+   "seconds": 0.24686951400508406
+  },
+  {
+   "color": -1,
+   "point": [
+    16,
+    11
+   ],
+   "seconds": 0.03198724699905142
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    3
+   ],
+   "seconds": 0.2815338799991878
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    3
+   ],
+   "seconds": 0.03229940400342457
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    4
+   ],
+   "seconds": 0.16943109500425635
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    2
+   ],
+   "seconds": 0.027573111998208333
+  },
+  {
+   "color": 1,
+   "point": [
+    2,
+    4
+   ],
+   "seconds": 0.4661164729986922
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    1
+   ],
+   "seconds": 0.03281458999845199
+  },
+  {
+   "color": 1,
+   "point": [
+    1,
+    5
+   ],
+   "seconds": 0.17404988600173965
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    7
+   ],
+   "seconds": 0.03294868700322695
+  },
+  {
+   "color": 1,
+   "point": [
+    10,
+    8
+   ],
+   "seconds": 6.605099770240486e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    1
+   ],
+   "seconds": 0.0326878170017153
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    4
+   ],
+   "seconds": 0.2338897369991173
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    4
+   ],
+   "seconds": 0.03302689400152303
+  },
+  {
+   "color": 1,
+   "point": [
+    4,
+    1
+   ],
+   "seconds": 0.10784642500220798
+  },
+  {
+   "color": -1,
+   "point": [
+    11,
+    1
+   ],
+   "seconds": 0.03320687799714506
+  },
+  {
+   "color": 1,
+   "point": [
+    3,
+    4
+   ],
+   "seconds": 0.17614408200461185
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    2
+   ],
+   "seconds": 0.03297223800473148
+  },
+  {
+   "color": 1,
+   "point": [
+    10,
+    0
+   ],
+   "seconds": 8.535500091966242e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    6
+   ],
+   "seconds": 0.03270709999924293
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    1
+   ],
+   "seconds": 0.17964701800519833
+  },
+  {
+   "color": -1,
+   "point": [
+    4,
+    8
+   ],
+   "seconds": 0.03340506599488435
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    12
+   ],
+   "seconds": 0.27120500300225103
+  },
+  {
+   "color": -1,
+   "point": [
+    16,
+    7
+   ],
+   "seconds": 0.03258423499937635
+  },
+  {
+   "color": 1,
+   "point": [
+    1,
+    6
+   ],
+   "seconds": 0.418345723002858
+  },
+  {
+   "color": -1,
+   "point": [
+    6,
+    12
+   ],
+   "seconds": 0.033805089005909394
+  },
+  {
+   "color": 1,
+   "point": [
+    4,
+    7
+   ],
+   "seconds": 0.8340036459994735
+  },
+  {
+   "color": -1,
+   "point": [
+    8,
+    1
+   ],
+   "seconds": 0.03273290899960557
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    1
+   ],
+   "seconds": 0.47635340899432776
+  },
+  {
+   "color": -1,
+   "point": [
+    3,
+    8
+   ],
+   "seconds": 0.032340616002329625
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    3
+   ],
+   "seconds": 0.8814167139935307
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    7
+   ],
+   "seconds": 0.03224556400527945
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    10
+   ],
+   "seconds": 0.19425368499651086
+  },
+  {
+   "color": -1,
+   "point": [
+    16,
+    1
+   ],
+   "seconds": 0.03265324899984989
+  },
+  {
+   "color": 1,
+   "point": [
+    2,
+    8
+   ],
+   "seconds": 0.06729144699784229
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    9
+   ],
+   "seconds": 0.03222441700199852
+  },
+  {
+   "color": 1,
+   "point": [
+    4,
+    9
+   ],
+   "seconds": 0.21301279700128362
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    1
+   ],
+   "seconds": 0.03228127799957292
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    11
+   ],
+   "seconds": 0.2165229879974504
+  },
+  {
+   "color": -1,
+   "point": [
+    12,
+    0
+   ],
+   "seconds": 0.0326048780043493
+  },
+  {
+   "color": 1,
+   "point": [
+    1,
+    3
+   ],
+   "seconds": 0.21467260400095256
+  },
+  {
+   "color": -1,
+   "point": [
+    10,
+    12
+   ],
+   "seconds": 0.033211103997018654
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    12
+   ],
+   "seconds": 0.21089895500335842
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    11
+   ],
+   "seconds": 0.03424246500071604
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    12
+   ],
+   "seconds": 0.22232646100019338
+  },
+  {
+   "color": -1,
+   "point": [
+    4,
+    3
+   ],
+   "seconds": 0.0321596909998334
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    1
+   ],
+   "seconds": 0.2223238480000873
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    11
+   ],
+   "seconds": 0.031986369998776354
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    3
+   ],
+   "seconds": 0.2207022689981386
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    6
+   ],
+   "seconds": 0.03202723499998683
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    9
+   ],
+   "seconds": 0.22266755500459112
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    10
+   ],
+   "seconds": 0.03317625800264068
+  },
+  {
+   "color": 1,
+   "point": [
+    1,
+    11
+   ],
+   "seconds": 0.22076519099937286
+  },
+  {
+   "color": -1,
+   "point": [
+    3,
+    11
+   ],
+   "seconds": 0.03329354099696502
+  },
+  {
+   "color": 1,
+   "point": [
+    3,
+    10
+   ],
+   "seconds": 0.05401923699537292
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    3
+   ],
+   "seconds": 0.0334593000006862
+  },
+  {
+   "color": 1,
+   "point": [
+    0,
+    4
+   ],
+   "seconds": 0.2206602070000372
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    12
+   ],
+   "seconds": 0.034096691000740975
+  },
+  {
+   "color": 1,
+   "point": [
+    0,
+    8
+   ],
+   "seconds": 0.21783387799951015
+  },
+  {
+   "color": -1,
+   "point": [
+    13,
+    0
+   ],
+   "seconds": 0.03321747799782315
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    0
+   ],
+   "seconds": 0.2223828069982119
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    7
+   ],
+   "seconds": 0.03393757899902994
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    5
+   ],
+   "seconds": 5.221500032348558e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    0
+   ],
+   "seconds": 0.03379432600195287
+  },
+  {
+   "color": 1,
+   "point": [
+    5,
+    6
+   ],
+   "seconds": 8.379400242120028e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    1
+   ],
+   "seconds": 0.03208696699584834
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    8
+   ],
+   "seconds": 5.7129000197164714e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    2
+   ],
+   "seconds": 0.03235375599615509
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    3
+   ],
+   "seconds": 5.856299685547128e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    5
+   ],
+   "seconds": 0.032933888003753964
+  },
+  {
+   "color": 1,
+   "point": [
+    2,
+    5
+   ],
+   "seconds": 6.104299973230809e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    9
+   ],
+   "seconds": 0.031724119995487854
+  },
+  {
+   "color": 1,
+   "point": [
+    2,
+    6
+   ],
+   "seconds": 5.63830035389401e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    10
+   ],
+   "seconds": 0.031910394005535636
+  },
+  {
+   "color": 1,
+   "point": [
+    10,
+    6
+   ],
+   "seconds": 5.521000275621191e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    11
+   ],
+   "seconds": 0.03180034500110196
+  },
+  {
+   "color": 1,
+   "point": [
+    5,
+    2
+   ],
+   "seconds": 5.39860047865659e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    0,
+    12
+   ],
+   "seconds": 0.03233269399788696
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    9
+   ],
+   "seconds": 5.73069992242381e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    0
+   ],
+   "seconds": 0.03254617399943527
+  },
+  {
+   "color": 1,
+   "point": [
+    3,
+    6
+   ],
+   "seconds": 6.979099998716265e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    2
+   ],
+   "seconds": 0.03274650900129927
+  },
+  {
+   "color": 1,
+   "point": [
+    7,
+    5
+   ],
+   "seconds": 5.6220997066702694e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    10
+   ],
+   "seconds": 0.03217587900144281
+  },
+  {
+   "color": 1,
+   "point": [
+    4,
+    6
+   ],
+   "seconds": 5.771200085291639e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    1,
+    12
+   ],
+   "seconds": 0.03280641099991044
+  },
+  {
+   "color": 1,
+   "point": [
+    13,
+    2
+   ],
+   "seconds": 6.3829000282567e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    0
+   ],
+   "seconds": 0.03343124000093667
+  },
+  {
+   "color": 1,
+   "point": [
+    3,
+    1
+   ],
+   "seconds": 7.188600284280255e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    1
+   ],
+   "seconds": 0.04131348900409648
+  },
+  {
+   "color": 1,
+   "point": [
+    10,
+    1
+   ],
+   "seconds": 9.21219980227761e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    2
+   ],
+   "seconds": 0.05283619999681832
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    6
+   ],
+   "seconds": 9.850000060396269e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    9
+   ],
+   "seconds": 0.049989956998615526
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    2
+   ],
+   "seconds": 5.6450997362844646e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    11
+   ],
+   "seconds": 0.04141874700144399
+  },
+  {
+   "color": 1,
+   "point": [
+    3,
+    9
+   ],
+   "seconds": 5.6462005886714906e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    2,
+    12
+   ],
+   "seconds": 0.03429799600417027
+  },
+  {
+   "color": 1,
+   "point": [
+    8,
+    11
+   ],
+   "seconds": 6.733000191161409e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    3,
+    0
+   ],
+   "seconds": 0.03367311200418044
+  },
+  {
+   "color": 1,
+   "point": [
+    9,
+    11
+   ],
+   "seconds": 8.099799742922187e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    3,
+    12
+   ],
+   "seconds": 0.03205444600462215
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    1
+   ],
+   "seconds": 7.139700028346851e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    4,
+    2
+   ],
+   "seconds": 0.03275844399468042
+  },
+  {
+   "color": 1,
+   "point": [
+    4,
+    10
+   ],
+   "seconds": 6.15070021012798e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    4,
+    11
+   ],
+   "seconds": 0.033101774999522604
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    12
+   ],
+   "seconds": 6.246200064197183e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    4,
+    12
+   ],
+   "seconds": 0.03272408400516724
+  },
+  {
+   "color": 1,
+   "point": [
+    6,
+    11
+   ],
+   "seconds": 6.305400165729225e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    0
+   ],
+   "seconds": 0.03289243999461178
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    4
+   ],
+   "seconds": 6.874300015624613e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    5,
+    10
+   ],
+   "seconds": 0.03293994900013786
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    10
+   ],
+   "seconds": 6.736200157320127e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    6,
+    0
+   ],
+   "seconds": 0.033051701000658795
+  },
+  {
+   "color": 1,
+   "point": [
+    14,
+    0
+   ],
+   "seconds": 7.078999624354765e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    6,
+    10
+   ],
+   "seconds": 0.03278357900126139
+  },
+  {
+   "color": 1,
+   "point": [
+    11,
+    0
+   ],
+   "seconds": 0.00010124099935637787
+  },
+  {
+   "color": -1,
+   "point": [
+    7,
+    0
+   ],
+   "seconds": 0.03219361499941442
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    8
+   ],
+   "seconds": 4.3068997911177576e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    8,
+    0
+   ],
+   "seconds": 0.032145851000677794
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    10
+   ],
+   "seconds": 4.683100269176066e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    9,
+    0
+   ],
+   "seconds": 0.03265549099887721
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    1
+   ],
+   "seconds": 6.834099622210488e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    9,
+    10
+   ],
+   "seconds": 0.03288922300271224
+  },
+  {
+   "color": 1,
+   "point": [
+    12,
+    10
+   ],
+   "seconds": 5.289499677019194e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    14,
+    11
+   ],
+   "seconds": 0.03264195399970049
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    4
+   ],
+   "seconds": 5.097599932923913e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    14,
+    12
+   ],
+   "seconds": 0.03249030400183983
+  },
+  {
+   "color": 1,
+   "point": [
+    15,
+    11
+   ],
+   "seconds": 5.249799869488925e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    15,
+    2
+   ],
+   "seconds": 0.028609524000785314
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    3
+   ],
+   "seconds": 4.255599924363196e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    15,
+    12
+   ],
+   "seconds": 0.021004089001507964
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    9
+   ],
+   "seconds": 6.035400292603299e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    16,
+    0
+   ],
+   "seconds": 0.011567950001335703
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    2
+   ],
+   "seconds": 4.310300573706627e-05
+  },
+  {
+   "color": -1,
+   "point": [
+    16,
+    6
+   ],
+   "seconds": 0.001812387999962084
+  },
+  {
+   "color": 1,
+   "point": [
+    16,
+    12
+   ],
+   "seconds": 1.876099850051105e-05
+  }
+ ],
+ "result": {
+  "board_winner": 0,
+  "competition_winner": -1,
+  "winning_line": []
+ }
+}

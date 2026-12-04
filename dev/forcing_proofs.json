@@ -1,0 +1,130 @@
+[
+  {
+    "game": "candidates/results/2026-12-03/formal6/games/yPeng-black-vs-kWang-white-s2026.json",
+    "index": 28,
+    "move": [
+      13,
+      3
+    ],
+    "kind": "vcf",
+    "proof": [
+      13,
+      5
+    ],
+    "fours": 6
+  },
+  {
+    "game": "candidates/results/2026-12-03/formal6/games/yPeng-black-vs-kWang-white-s2026.json",
+    "index": 32,
+    "move": [
+      13,
+      7
+    ],
+    "kind": "vcf",
+    "proof": [
+      10,
+      4
+    ],
+    "fours": 6
+  },
+  {
+    "game": "candidates/results/2026-12-03/formal6/games/yPeng-black-vs-kWang-white-s2026.json",
+    "index": 34,
+    "move": [
+      10,
+      4
+    ],
+    "kind": "double-win",
+    "fours": 8
+  },
+  {
+    "game": "candidates/results/2026-12-03/formal6/games/yPeng-black-vs-zhZhang-white-s42.json",
+    "index": 46,
+    "move": [
+      4,
+      3
+    ],
+    "kind": "vcf",
+    "proof": [
+      7,
+      9
+    ],
+    "fours": 9
+  },
+  {
+    "game": "candidates/results/2026-12-03/formal6/games/yPeng-black-vs-zhZhang-white-s42.json",
+    "index": 48,
+    "move": [
+      4,
+      3
+    ],
+    "kind": "double-win",
+    "fours": 8
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7103.json",
+    "index": 32,
+    "move": [
+      7,
+      9
+    ],
+    "kind": "vcf",
+    "proof": [
+      12,
+      8
+    ],
+    "fours": 9
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7103.json",
+    "index": 34,
+    "move": [
+      7,
+      9
+    ],
+    "kind": "double-win",
+    "fours": 6
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7105.json",
+    "index": 48,
+    "move": [
+      2,
+      7
+    ],
+    "kind": "vcf",
+    "proof": [
+      11,
+      1
+    ],
+    "fours": 7
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "move": [
+      7,
+      3
+    ],
+    "kind": "vcf",
+    "proof": [
+      15,
+      2
+    ],
+    "fours": 7
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "move": [
+      7,
+      8
+    ],
+    "kind": "vcf",
+    "proof": [
+      10,
+      6
+    ],
+    "fours": 8
+  }
+]

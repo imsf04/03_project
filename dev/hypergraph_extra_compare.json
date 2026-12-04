@@ -1,0 +1,2158 @@
+[
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      8,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1046
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      9,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1024
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      9,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1032
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      9,
+      9
+    ],
+    "outcome": "proven",
+    "nodes": 163
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      9,
+      10
+    ],
+    "outcome": "proven",
+    "nodes": 163
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      9,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 979
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      10,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1021
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      11,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 976
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      11,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1044
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      11,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1021
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      11,
+      6
+    ],
+    "outcome": "proven",
+    "nodes": 255
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      12,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1080
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      12,
+      7
+    ],
+    "outcome": "proven",
+    "nodes": 231
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      13,
+      8
+    ],
+    "outcome": "aborted",
+    "nodes": 1045
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      14,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1028
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7107.json",
+    "index": 36,
+    "color": 1,
+    "move": [
+      16,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 960
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      6,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1000
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      7,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1024
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      7,
+      10
+    ],
+    "outcome": "proven",
+    "nodes": 929
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      8,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1026
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      8,
+      9
+    ],
+    "outcome": "proven",
+    "nodes": 461
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      9,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1031
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      10,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 924
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      10,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 964
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      11,
+      5
+    ],
+    "outcome": "proven",
+    "nodes": 431
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      11,
+      6
+    ],
+    "outcome": "proven",
+    "nodes": 231
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      11,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 880
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      12,
+      5
+    ],
+    "outcome": "proven",
+    "nodes": 199
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7111.json",
+    "index": 14,
+    "color": 1,
+    "move": [
+      13,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 967
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      0,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 1149
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      1,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 942
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      2,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1034
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      2,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 718
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      2,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1085
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      3,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 988
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      3,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1131
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      3,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1115
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      4,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 861
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      7,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1033
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      7,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 1024
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      8,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1064
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      9,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1071
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      10,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 1083
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      10,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1147
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      10,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1023
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      10,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1117
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 44,
+    "color": 1,
+    "move": [
+      10,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1050
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      0,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 1126
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      1,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1113
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      2,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 976
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      2,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1143
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      2,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1176
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      3,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 1175
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      3,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1136
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      3,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1167
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      4,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1165
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      6,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1156
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      7,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1107
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      7,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 1106
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      8,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1136
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      9,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1197
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      9,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1156
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      10,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 1111
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      10,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1109
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      10,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1175
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      10,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1146
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      11,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1161
+  },
+  {
+    "game": "candidates/results/2026-12-03/seed10/games/yPeng-black-vs-zhZhang-white-s7117.json",
+    "index": 46,
+    "color": 1,
+    "move": [
+      12,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1195
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      0,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1071
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      0,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 912
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      1,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1048
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      1,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1055
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      1,
+      8
+    ],
+    "outcome": "aborted",
+    "nodes": 1058
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      2,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1067
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      2,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 997
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      3,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1006
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      4,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 995
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      4,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1086
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      4,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1025
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      5,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 986
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      5,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 695
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      5,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 1016
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      5,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1034
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      6,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 949
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      6,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 982
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      6,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1040
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      6,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 997
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      6,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 973
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      7,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 993
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      7,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 917
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      7,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 987
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      7,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 903
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      8,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 814
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 20,
+    "color": 1,
+    "move": [
+      8,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 933
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      0,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 998
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      0,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1003
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      0,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 951
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      1,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 975
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      1,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1004
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      1,
+      8
+    ],
+    "outcome": "aborted",
+    "nodes": 958
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      1,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 894
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      2,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 958
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      2,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1001
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      3,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1018
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      4,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1006
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      4,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1019
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      4,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1064
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      4,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1089
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      5,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1043
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      5,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 964
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      5,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 1080
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      5,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1111
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      6,
+      1
+    ],
+    "outcome": "aborted",
+    "nodes": 1073
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      6,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1083
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      6,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1062
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      6,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 986
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      6,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1089
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      7,
+      0
+    ],
+    "outcome": "aborted",
+    "nodes": 951
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      7,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 975
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      7,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1040
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      7,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1052
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      8,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1083
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way/games/yPeng-black-vs-kWang-white-s7101.json",
+    "index": 22,
+    "color": 1,
+    "move": [
+      8,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1053
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      1,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1300
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      2,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1140
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      3,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1245
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      4,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1318
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      4,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1213
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      5,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 1233
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      8,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1306
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      8,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1201
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      8,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1188
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      11,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1232
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      12,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1231
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      13,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1297
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      13,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1066
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      13,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 946
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 64,
+    "color": 1,
+    "move": [
+      13,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1324
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      1,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1293
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      2,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1293
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      2,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1304
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      4,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1315
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      4,
+      8
+    ],
+    "outcome": "aborted",
+    "nodes": 1344
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      4,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1333
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      5,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 1368
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      7,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1335
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      8,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1342
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      8,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1346
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      8,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1339
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      11,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1333
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      12,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1334
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      13,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1340
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      13,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1147
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      13,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1327
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 66,
+    "color": 1,
+    "move": [
+      13,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1326
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      1,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1261
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      2,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1070
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      2,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1281
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      4,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1267
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      4,
+      8
+    ],
+    "outcome": "aborted",
+    "nodes": 1304
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      4,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1285
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      5,
+      9
+    ],
+    "outcome": "aborted",
+    "nodes": 1300
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      7,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1266
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      8,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1267
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      8,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1244
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      8,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1266
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      11,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1272
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      12,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1251
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      13,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1243
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      13,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 999
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      13,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1152
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 68,
+    "color": 1,
+    "move": [
+      13,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1187
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      2,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1053
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      4,
+      8
+    ],
+    "outcome": "aborted",
+    "nodes": 1202
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      4,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1038
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      7,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1229
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      8,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1194
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      8,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1136
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      8,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1247
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      11,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1093
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      12,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1239
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      13,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1018
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      13,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 925
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      13,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 871
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 70,
+    "color": 1,
+    "move": [
+      13,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1130
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      2,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1165
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      7,
+      11
+    ],
+    "outcome": "no proof",
+    "nodes": 734
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      8,
+      2
+    ],
+    "outcome": "aborted",
+    "nodes": 1310
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      8,
+      3
+    ],
+    "outcome": "aborted",
+    "nodes": 1308
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      8,
+      4
+    ],
+    "outcome": "aborted",
+    "nodes": 1288
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      11,
+      7
+    ],
+    "outcome": "aborted",
+    "nodes": 1254
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      12,
+      6
+    ],
+    "outcome": "aborted",
+    "nodes": 1010
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      13,
+      5
+    ],
+    "outcome": "aborted",
+    "nodes": 1299
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      13,
+      10
+    ],
+    "outcome": "aborted",
+    "nodes": 1284
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      13,
+      11
+    ],
+    "outcome": "aborted",
+    "nodes": 1320
+  },
+  {
+    "game": "candidates/results/2026-12-03/three-way-spread/games/yPeng-black-vs-kWang-white-s42.json",
+    "index": 72,
+    "color": 1,
+    "move": [
+      13,
+      12
+    ],
+    "outcome": "aborted",
+    "nodes": 1307
+  }
+]
